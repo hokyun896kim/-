@@ -171,7 +171,7 @@ def _prologue(md):
             buf.clear()
     for b in blocks:
         s=b.strip()
-        if re.match(r'^#\s+프롤로그', s) or re.match(r'^##\s', s): continue   # 제목/부제 헤딩 제거
+        if re.match(r'^#\s+(프롤로그|에필로그)', s) or re.match(r'^##\s', s): continue   # 제목/부제 헤딩 제거
         m=re.match(r'^###\s+(.+)', s)
         if m: flush(); E.append(('h3', clean(m.group(1)))); continue
         f=_fig(s)
@@ -261,6 +261,8 @@ def _appendix(md):
         if _is_table(s):
             rows,hdr=_parse_table(s); E.append(('gtable', rows, hdr)); continue
         m=re.match(r'^##\s+(\d+)\.\s*(.+)', s)
+        if m: E.append(('cat', m.group(1), clean(m.group(2)))); continue
+        m=re.match(r'^#{1,2}\s+부록\s+([A-Z])\.\s*(.+)', s)   # '# 부록 A. 제목' — 예전엔 '#'가 붙은 문단으로 찍혔다
         if m: E.append(('cat', m.group(1), clean(m.group(2)))); continue
         m=re.match(r'^#{2,4}\s+(.+)', s)
         if m: E.append(('h3', clean(m.group(1)))); continue

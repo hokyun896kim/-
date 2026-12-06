@@ -161,7 +161,7 @@ def _prologue(md):
             buf.clear()
     for b in blocks:
         s=b.strip()
-        if re.match(r'^#\s+프롤로그', s) or re.match(r'^##\s', s): continue   # 제목/부제 헤딩 제거
+        if re.match(r'^#\s+(프롤로그|에필로그)', s) or re.match(r'^##\s', s): continue   # 제목/부제 헤딩 제거
         m=re.match(r'^###\s+(.+)', s)
         if m: flush(); E.append(('h3', clean(m.group(1)))); continue
         if re.match(r'^[-*]\s+', s):

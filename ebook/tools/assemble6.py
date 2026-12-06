@@ -76,4 +76,6 @@ print(f"장 {len(chs)}개 · 그림 {len(figs)}개 · 질문 카드 {nq}개 · �
 if errs:
     print("검사 실패:"); print("\n".join(errs[:80])); sys.exit(1)
 if "--check-only" not in sys.argv:
+    if "\n# 부록\n" in SRC.read_text(encoding="utf-8") and "--force" not in sys.argv:
+        sys.exit("이미 조립된 원고입니다(조립 뒤 고친 내용이 지워짐). 덮어쓰려면 --force")
     SRC.write_text(full, encoding="utf-8"); print("저장:", SRC)

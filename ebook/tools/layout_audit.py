@@ -2,7 +2,7 @@
 """조판 감사 — build/preview.html(마지막 build_preview 결과)을 다시 조판해 검사한다.
 사용: cd ebook && python3 tools/layout_audit.py
 검사: ① 쪽 아래 25% 이상 빈 쪽(다음 쪽이 장/부 시작이 아닌데) ② 줄머리 금칙 부호 ③ 양끝맞춤으로 단어 사이가 0.8em 넘게 벌어진 줄
-      ④ 1~4글자 꼬리줄(본문 문단) ⑤ 쪽 경계에 걸친 박스·그림."""
+      ④ 1~4글자 꼬리줄(본문 문단) ⑤ 쪽 경계에 걸친 박스·그림 ⑥ 본문 영역 오른쪽 밖으로 넘친 글자(6권 표 넘침 뒤 추가)."""
 import pathlib, re, sys
 from weasyprint import HTML
 ROOT = pathlib.Path(__file__).resolve().parent.parent
@@ -27,7 +27,7 @@ def texts(b, out):
     if type(b).__name__ == "TextBox": out.append(b)
     for c in kids(b): texts(c, out)
 
-gaps, kinsoku, loose, tails, split = [], [], [], [], []
+gaps, kinsoku, loose, tails, split, over = [], [], [], [], [], []
 BAD = set(".,)]}」』”’!?:;·…%")
 def walk(b, pg, seen):
     el = getattr(b, "element", None)
@@ -49,7 +49,12 @@ def walk(b, pg, seen):
         if type(c).__name__ != "LineBox": walk(c, pg, seen)
 
 seen = {}
-for i, p in enumerate(P, 1): walk(p._page_box, i, seen)
+for i, p in enumerate(P, 1):
+    walk(p._page_box, i, seen)
+    pb = p._page_box; right = pb.content_box_x() + pb.width + 1      # 본문 영역 오른쪽 끝
+    tb = []; texts(pb, tb)
+    bad = [x for x in tb if x.position_x + x.width > right and x.text.strip()]
+    if bad: over.append((i, bad[0].text.strip()[:24], f"+{max(x.position_x + x.width - right for x in bad):.0f}px"))
 split = sorted(min(v) for v in seen.values() if len(v) > 1)
 for i, p in enumerate(P[:-1]):
     pb = p._page_box; frac = 1 - (bottom(pb) - pb.content_box_y()) / pb.height
@@ -57,6 +62,6 @@ for i, p in enumerate(P[:-1]):
     if frac > 0.25 and not ({"chapopen", "partpage", "authorbio", "colophon", "toc", "coverpage"} & acc) and i > 1:
         gaps.append((i + 1, f"{frac:.0%}"))
 print(f"PAGES {len(P)}")
-for name, v in [("쪽 아래 25%+ 빈 쪽", gaps), ("쪽을 넘는 박스·그림(시작 쪽)", split), ("줄머리 금칙", kinsoku), ("벌어진 줄(>0.8em)", loose), ("꼬리줄(≤4자)", tails)]:
+for name, v in [("쪽 밖으로 넘친 글자", over), ("쪽 아래 25%+ 빈 쪽", gaps), ("쪽을 넘는 박스·그림(시작 쪽)", split), ("줄머리 금칙", kinsoku), ("벌어진 줄(>0.8em)", loose), ("꼬리줄(≤4자)", tails)]:
     print(f"== {name}: {len(v)}")
     for x in v[:40]: print("  ", x)

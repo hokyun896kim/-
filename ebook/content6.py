@@ -38,7 +38,11 @@ EXTRA_CSS=("p,li{orphans:3;widows:3}"
            ".keybox{display:block}"
            # 긴 표(7행 이상)·긴 목록은 쪽을 넘어가도 되게 — 행·항목 하나는 쪼개지 않는다(쪽 아래 큰 빈칸 방지)
            "table.gtbl.long{page-break-inside:auto} table.gtbl tr{page-break-inside:avoid}"
-           "ul.bullets,ul.numlist{page-break-inside:auto} ul.bullets li,ul.numlist li{page-break-inside:avoid}")
+           "ul.bullets,ul.numlist{page-break-inside:auto} ul.bullets li,ul.numlist li{page-break-inside:avoid}"
+           # 6권 표는 첫 칸에 긴 문장이 오는 경우가 많다 → 첫 칸 줄바꿈 허용(쪽 밖으로 넘치던 문제)
+           "table.gtbl td:first-child{white-space:normal;min-width:22mm}"
+           "table.gtbl td,table.gtbl th{overflow-wrap:anywhere} table.gtbl th{white-space:normal}"
+           "table.gtbl{page-break-inside:auto}")
 # 미리보기 샘플 PDF(sample_pdf.py): 표지~1장 + 구매 안내 쪽. 색은 표지(남색·파랑·금색)에 맞춤
 SAMPLE={
  "out":"book6_sample.pdf", "rerender":True,

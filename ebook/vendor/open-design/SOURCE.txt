@@ -1,0 +1,1 @@
+source: https://github.com/nexu-io/open-design @ de4359c — Apache-2.0, 선별: design-review creative-director design-brief color-expert

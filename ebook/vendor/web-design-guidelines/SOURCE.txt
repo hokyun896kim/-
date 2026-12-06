@@ -1,0 +1,1 @@
+source: https://github.com/vercel-labs/agent-skills @ 5a37a63 — skills/web-design-guidelines, MIT (README)

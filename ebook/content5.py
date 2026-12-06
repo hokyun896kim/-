@@ -38,7 +38,8 @@ EXTRA_CSS=("p,li{orphans:3;widows:3}"
            ".keybox{display:block}"
            # 긴 표(7행 이상)·긴 목록은 쪽을 넘어가도 되게 — 행·항목 하나는 쪼개지 않는다(쪽 아래 큰 빈칸 방지)
            "table.gtbl.long{page-break-inside:auto} table.gtbl tr{page-break-inside:avoid}"
-           "ul.bullets,ul.numlist{page-break-inside:auto} ul.bullets li,ul.numlist li{page-break-inside:avoid}")
+           "ul.bullets,ul.numlist{page-break-inside:auto} ul.bullets li,ul.numlist li{page-break-inside:avoid}"
+           "table.gtbl th{white-space:normal} table.gtbl td,table.gtbl th{overflow-wrap:anywhere}")   # 장 첫머리 표가 쪽 밖으로 넘치던 문제(2026-12-06)
 # 미리보기 샘플 PDF(sample_pdf.py): 표지~1장 + 구매 안내 쪽. 색은 표지(남색·파랑·금색)에 맞춤
 SAMPLE={
  "out":"book5_sample.pdf", "rerender":True,

@@ -56,11 +56,13 @@ full = main + "\n" + apx
 # ── 검사
 errs = []
 for n, l in enumerate(full.splitlines(), 1):
-    if l.startswith("|") or l.startswith("`"): continue
-    for mm in re.finditer(r"\S*(?:고|며|지만|면서|아서|어서),", l):
+    if l.startswith(("|", "`", "#")): continue
+    lq = re.sub(r"“[^”]*”|\"[^\"]*\"|<!--.*?-->", "", l)          # 원문 인용·주석 안은 검사하지 않음
+    for mm in re.finditer(r"\S*(?:고|며|지만|면서|아서|어서),", lq):
         if mm.group(0) not in ("그리고,", "그러고,"): errs.append(f"{n}: 연결어미 뒤 쉼표 '{mm.group(0)}'")
     if re.search(r"중요한 것은|핵심은 .*입니다", l): errs.append(f"{n}: 분열문")
-    if "!" in l and not l.startswith("!["): errs.append(f"{n}: 느낌표")
+    if "!" in lq.replace("<!--", "") and not l.startswith("!["): errs.append(f"{n}: 느낌표")
+    if "보류:" in l: errs.append(f"{n}: 보류 표시 남음")
     if l.startswith("![") and not re.match(r"^!\[그림 [\d\-]+\. .+\]\(build/img/ig6_\w+\.png\)$", l): errs.append(f"{n}: 그림 줄 형식 {l[:60]}")
     for b in BANNED:
         if b in l: errs.append(f"{n}: 금지어 {b}")

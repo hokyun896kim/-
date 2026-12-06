@@ -39,7 +39,7 @@ def fig_9a():
     mb("1.15 × 1.13 × 14.2/12.0 ≈ 1.538", "53.8%", "1,850 ÷ 1,200 ≈ 1.542", "54.2%", "14.23%",
        "54% 넘게", "1,850 ÷ 13,000 = 14.23%", "1,200억 원 → 1,850억 원", "12.0%", "14.2%",
        "13,000 ÷ 10,000", "2025A", "2027E", "가상의 B사")
-    W, H = 2400, 1600; b = []
+    W, H = 2400, 1536; b = []
     y0 = head(b, "숫자 그림 · 5권 2장 가상의 B사 추정표, 11월 25일 진단", "식이 붙은 지적이 틀렸다: 원 숫자로 나누면 54%를 넘는다")
     # 위: 추정표 축약
     b.append(card(80, y0, 2240, 216))
@@ -371,7 +371,7 @@ def fig_15a():
     mb("열 번 남짓", "일곱 번", "세 번", "읽지 않고 넘긴 여덟 번에도 이유가 남았다", "1·2단계에서 넘긴 일곱 번에도",
        "내후년 이익이 1,400억 원", "내년 순이익이 1,400억 원", "2025A", "2026E", "2027E", "12.0%", "13.0%",
        "14.2%", "2.2%포인트", "1.2%포인트", "3분기 실적", "1·2단계에서 끝났습니다", "5단계까지")
-    W, H = 2400, 1480; b = []
+    W, H = 2400, 1360; b = []
     y0 = head(b, "숫자 그림 · 5권 14장과 2·3장 초고, 11월 25일", "숫자는 맞았고, 숫자를 가리키는 말이 틀렸다")
     # 왼쪽: 횟수
     x0, pw = 80, 1080
@@ -391,10 +391,10 @@ def fig_15a():
     b.append(card(x0, cy, pw, 336))
     b.append(T(x0 + 48, cy + 64, "마무리 문장(처음)", "note", MUTE))
     s1, s2 = "“읽지 않고 넘긴 ", "여덟 번에도 이유가 남았다”"
-    b.append(T(x0 + 48, cy + 140, s1 + s2, "body", INK, 500))
     xe = x0 + 48 + tw(s1)
-    b.append(pen_circle(xe + tw("여덟") / 2, cy + 126, tw("여덟") / 2 + 30, 40))
-    b.append(hand(xe - 60, cy + 228, "앞 문단 어디에도 없는 수", 68))
+    b.append(T(x0 + 48, cy + 140, s1 + s2, "body", INK, 700))
+    b.append(pen_circle(xe + tw("여덟") / 2, cy + 124, tw("여덟") / 2 + 12, 60))
+    b.append(hand(xe + 80, cy + 232, "앞 문단 어디에도 없는 수", 64))
     b.append(T(x0 + 48, cy + 300, "고친 뒤 “1·2단계에서 넘긴 일곱 번에도 …”", "note", SUB, 500))
     # 오른쪽: 연도
     x0 = 1240
@@ -411,7 +411,6 @@ def fig_15a():
         b.append(T(x + cw / 2, yc + 132, nm, "body", INK if i < 3 else MUTE, 700, "middle"))
         b.append(T(x + cw / 2, yc + 188, colh, "note", MUTE, 500, "middle"))
         if opm: b.append(T(x + cw / 2, yc + 272, opm, "body", INK, 500, "middle"))
-    b.append(T(x0 - 0, yc + 272, "", "note"))
     b.append(T(x0 + 4 * cw + 3 * gp, yc + 272, "← 영업이익률", "note", MUTE, 500, "end"))
     # '내후년' 화살표가 2027E를 가리킴 → 빨간 X
     ax = x0 + 2 * (cw + gp) + cw / 2
@@ -452,7 +451,7 @@ def fig_16a():
     b.append(T(176, ly + 128, fits("『호재일까, 함정일까』 → 『매수 의견만 있는 나라』", 840, 36), size=36, fill=INK, w=500))
     for k in range(2):
         b.append(T(120, ly + 192 + k * 52, "✓", "body", INK, 700))
-        b.append(R(176, ly + 168 + k * 52, 520 - k * 140, 24, RULE))
+        b.append(R(176, ly + 168 + k * 52, 520 - k * 220, 24, RULE))
     b.append(T(1000, ly + 252, "목록에 오른 것은 모두 바뀜", "note", MUTE, 500, "end"))
     # 목록 밖 쪽지
     sx, sy = 1088, ly + 136
@@ -490,20 +489,19 @@ def fig_16a():
         b.append(T(x if anc == "middle" else x - 18, tl + 124, s2, "note", SUB, 500, anc))
     qy = tl + 232
     q1 = "“내 생활과 계좌으로”"
-    b.append(T(120, qy, q1, "body", INK, 500))
     xq = 120 + tw("“내 생활과 계좌")
+    b.append(T(120, qy, q1, "body", INK, 700))
     b.append(pen_strike(xq, qy, tw("으로"), 42))
     b.append(arrow_h(150 + tw(q1), 270 + tw(q1), qy - 14))
     b.append(T(300 + tw(q1), qy, "“내 생활과 계좌로”", "body", INK, 700))
     # 조사 규칙
     bx = 1760
-    b.append(card(bx, dy + 136, 560, 328))
+    b.append(card(bx, dy + 136, 560, 280))
     b.append(T(bx + 40, dy + 200, "조사 ‘로’와 ‘으로’", "note", MUTE, 700))
     b.append(T(bx + 40, dy + 280, "계좌 + 로", "head", INK, 700))
     b.append(T(bx + 520, dy + 280, "받침 없음", "note", SUB, 500, "end"))
     b.append(T(bx + 40, dy + 368, "통장 + 으로", "head", INK, 700))
     b.append(T(bx + 520, dy + 368, "받침 있음", "note", SUB, 500, "end"))
-    b.append(T(bx + 40, dy + 432, "‘통장으로’처럼", "note", MUTE))
     return save("16a", W, H, b)
 
 # ───────────────────────── 17장 ─────────────────────────
@@ -516,24 +514,24 @@ def fig_17a():
        "점심시간, 김치찌개가 막 나왔을 때 휴대폰이 짧게 떨립니다.", "줄이다 보면 무언가는 떨어져 나갑니다.",
        "방금 본 기간이 그 하나입니다.", "초안보니까 좀 많이 글이 딱딱하던데", "응 잘썼네",
        "humanize-korean light: 변경 0%", "v0.1", "v0.2", "스크립트로 확인", "11월 22일")
-    W, H = 2400, 1480; b = []
+    W, H = 2400, 1376; b = []
     y0 = head(b, "화면 재현 · 4권 프롤로그와 1장 초고, 11월 22일", "틀린 문장은 없었고, 목소리가 교과서였다")
-    sh = 600
+    sh = 584
     for k, (x, ttl, sub, lines, col) in enumerate([(80, "초고 v0.1", "교과서 말투", v1, MUTE),
                                                     (1240, "고쳐 쓴 v0.2", "옆자리 선배 말투", v2, INK)]):
         b.append(card(x, y0, 1080, sh))
         b.append(T(x + 48, y0 + 80, ttl, "head", col, 700))
         b.append(T(x + 1032, y0 + 80, sub, "note", MUTE, 500, "end"))
         b.append(L(x + 48, y0 + 120, x + 1032, y0 + 120, INK if k else MUTE, 3))
-        for j in range(7):
-            b.append(L(x + 48, y0 + 200 + j * 64, x + 1032, y0 + 200 + j * 64, RULE, 2))
+        for j in range(6):
+            b.append(L(x + 48, y0 + 208 + j * 64, x + 1032, y0 + 208 + j * 64, RULE, 2))
         for i, ls in enumerate(lines):
             for m, s in enumerate(ls):
-                yy = y0 + 184 + i * 160 + m * 64
+                yy = y0 + 192 + i * 128 + m * 64
                 b.append(T(x + 56, yy, fits(s, 960), "body", col, 500))
     # 빨간 밑줄: 새로 들어온 장면
     a = tw("“점심시간, "); bb = tw("“점심시간, 김치찌개가 막 나왔을 때")
-    b.append(pen(1240 + 56 + a, y0 + 200, 1240 + 56 + bb, y0 + 198, 7))
+    b.append(pen(1240 + 56 + a, y0 + 206, 1240 + 56 + bb, y0 + 204, 7))
     # 같은 것 띠
     gy = y0 + sh + 48
     b.append(R(80, gy, 2240, 112, "#F3F4F2", RULE, 3))
@@ -552,9 +550,8 @@ def fig_17a():
     w2 = tw(q2) + 96; x2 = ax + 160 + tw("v0.2를 읽고", "note") + 32
     b.append(rr(x2, by, w2, 104, CARD, INK, 3, 52))
     b.append(T(x2 + 48, by + 68, q2, "body", INK, 700))
-    b.append(T(2320, by + 66, "윤문 도구 점검", "note", MUTE, 700, "end"))
-    b.append(T(2320, by + 124, "humanize-korean light: 변경 0%", "note", SUB, 500, "end"))
-    assert x2 + w2 < 2320 - tw("humanize-korean light: 변경 0%", "note") - 40 or True
+    b.append(T(80, by + 184, "고쳐 쓴 뒤 윤문 도구 점검", "note", MUTE, 700))
+    b.append(T(80 + tw("고쳐 쓴 뒤 윤문 도구 점검  ", "note"), by + 184, "humanize-korean light: 변경 0%", "note", SUB, 500))
     return save("17a", W, H, b)
 
 # ───────────────────────── 18장 ─────────────────────────

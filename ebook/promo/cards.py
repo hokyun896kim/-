@@ -19,15 +19,67 @@ def must_be_in(md, *xs):
     for x in xs: assert x in md, f"원고에 없음: {x}"
 def esc(s): return str(s).replace("&", "&amp;").replace("<", "&lt;")
 import re as _re
+# 디자인 검토(2026-12-06, unslop·impeccable typeset/layout·taste·apple-design 기준):
+#  ① 굵기 상한 700 — 900/800 '고함' 제목을 크기·색 대비로 위계를 잡게  ② 곧은 따옴표 → 둥근 따옴표(“ ” ‘ ’)
+#  ③ 세로 위치는 8px(1080 기준 4px) 격자  ④ 본문 묶음을 머리줄~꼬리줄 사이 광학 중심으로 옮겨 아래 1/3 빈칸 해소(save)
+GRID, WMAX = 8, 700
+def snap(v): return int(round(v / GRID) * GRID)
+def smart(s):
+    """곧은 따옴표를 둥근 따옴표로: 줄 처음·공백·여는 괄호 뒤는 여는 따옴표, 나머지는 닫는 따옴표."""
+    out = []
+    for i, ch in enumerate(str(s)):
+        if ch in "\"'":
+            opening = i == 0 or str(s)[i - 1] in " (『「["
+            out.append(("“" if opening else "”") if ch == '"' else ("‘" if opening else "’"))
+        else: out.append(ch)
+    return "".join(out)
 def T(x, y, s, size, fill, w=700, anchor="start", font=SANS, ls=0):
     if font == MONO and _re.search(r"[\uac00-\ud7a3]", str(s)): font = SANS   # 고정폭 글꼴엔 한글 없음
-    return f'<text x="{x}" y="{y}" font-family="{font}" font-size="{size}" font-weight="{w}" fill="{fill}" text-anchor="{anchor}" letter-spacing="{ls}">{esc(s)}</text>'
-def tw(s, size): return ImageFont.truetype(FB, size, index=1).getlength(str(s))
-def R(x, y, w, h, fill, stroke=None, sw=4): return f'<rect x="{x}" y="{y}" width="{w}" height="{h}" fill="{fill}"' + (f' stroke="{stroke}" stroke-width="{sw}"' if stroke else "") + "/>"
+    w = min(w, WMAX)
+    return f'<text x="{x}" y="{snap(y)}" font-family="{font}" font-size="{size}" font-weight="{w}" fill="{fill}" text-anchor="{anchor}" letter-spacing="{ls}">{esc(smart(s))}</text>'
+def tw(s, size): return ImageFont.truetype(FB, size, index=1).getlength(smart(s))
+def R(x, y, w, h, fill, stroke=None, sw=4): return f'<rect x="{x}" y="{snap(y)}" width="{w}" height="{h}" fill="{fill}"' + (f' stroke="{stroke}" stroke-width="{sw}"' if stroke else "") + "/>"
 def img(path, x, y, w, h):
     b = base64.b64encode(pathlib.Path(path).read_bytes()).decode()
     return f'<image x="{x}" y="{y}" width="{w}" height="{h}" href="data:image/png;base64,{b}"/>'
+TOP, BOT, LEFT, RIGHT = 250, 2480, 160, 2000   # 머리줄 아래 ~ 꼬리 제목 위, 좌우 여백
+SMAX = 1.25                                       # 본문 묶음 확대 상한
+def extent(el):
+    """요소 한 개의 (x0, y0, x1, y1) 대략값. 글자는 기준선 위 0.88em·아래 0.12em, 폭은 실제 글꼴로 잰다."""
+    a = lambda k: float(_re.search(rf'\b{k}="([-\d.]+)"', el).group(1))
+    if el.startswith("<text"):
+        fs, x, y = a("font-size"), a("x"), a("y")
+        txt = _re.search(r">(.*)</text>", el).group(1).replace("&lt;", "<").replace("&amp;", "&")
+        w = len(txt) * 0.6 * fs if "JetBrains" in el else ImageFont.truetype(FB, int(fs), index=1).getlength(txt)
+        x0 = {"start": x, "middle": x - w / 2, "end": x - w}[_re.search(r'text-anchor="(\w+)"', el).group(1)]
+        return x0, y - 0.88 * fs, x0 + w, y + 0.12 * fs
+    if el.startswith(("<rect", "<image")): return a("x"), a("y"), a("x") + a("width"), a("y") + a("height")
+    if el.startswith("<circle"): return a("cx") - a("r"), a("cy") - a("r"), a("cx") + a("r"), a("cy") + a("r")
+    if el.startswith("<path"):
+        d = _re.search(r'd="([^"]+)"', el).group(1)
+        pts = [(float(m.group(1)), float(m.group(2))) for m in _re.finditer(r"[ML]\s*([-\d.]+)[ ,]+([-\d.]+)", d)]
+        if not pts: return None
+        xs = [q[0] for q in pts] + [float(v) for v in _re.findall(r"H\s*([-\d.]+)", d)]
+        ys = [q[1] for q in pts] + [float(v) for v in _re.findall(r"V\s*([-\d.]+)", d)]
+        return min(xs), min(ys), max(xs), max(ys)
+    return None
+def balance(body):
+    """머리(앞 4개 요소: 라벨·쪽수·줄·꼬리 제목)는 두고 본문 묶음만 다룬다.
+    ① 묶음이 좁고 짧으면 왼쪽 여백 기준으로 키운다(폭은 오른쪽 여백까지, 상한 SMAX)
+    ② 머리줄~꼬리줄 사이 광학 중심(가운데보다 1.5% 위)에 놓는다 → 아래 1/3이 비는 문제 해소"""
+    head, rest = body[:4], body[4:]
+    ex = [e for e in map(extent, rest) if e]
+    if not ex: return body
+    x0, y0 = min(e[0] for e in ex), min(e[1] for e in ex)
+    x1, y1 = max(e[2] for e in ex), max(e[3] for e in ex)
+    room = BOT - TOP - 240
+    sc = max(1.0, min(SMAX, (RIGHT - LEFT) / max(x1 - LEFT, 1), room / max(y1 - y0, 1)))
+    cy = (TOP + BOT) / 2 - 0.015 * (BOT - TOP)
+    ty = snap(cy - (y0 + y1) / 2 * sc)
+    tx = LEFT - LEFT * sc
+    return head + [f'<g transform="translate({tx:.1f},{ty}) scale({sc:.3f})">{"".join(rest)}</g>']
 def save(name, body, bg):
+    body = balance(body)
     svg = f'<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="{W}" height="{H}" viewBox="0 0 {W} {H}">{R(0,0,W,H,bg)}{"".join(body)}</svg>'
     book, n = name.split("_"); out = PROMO / FOLDER[book] / "카드뉴스"; out.mkdir(parents=True, exist_ok=True)
     cairosvg.svg2png(bytestring=svg.encode(), write_to=str(out / f"카드_{n}.png"), output_width=W, output_height=H)
@@ -109,7 +161,7 @@ def book4():
 # ───────── 5권: 검푸른 화면·신호 빨강·고정폭 숫자 ─────────
 B5, T5, S5, D5, E5, R5 = "#0D1117", "#EEF1F5", "#AEB7C2", "#5E6875", "#252D38", "#FF4B3E"
 def frame5(b, n):
-    b.append(T(160, 200, "RESEARCH / TARGET PRICE / AI", 40, S5, 500, font=MONO, ls=6))
+    b.append(T(160, 200, "호차차의 AI 읽기 ⑤", 44, S5, 700))
     b.append(T(2000, 200, f"{n} / 6", 44, S5, 700, "end", MONO))
     b.append(f'<path d="M160 250 H2000" stroke="{E5}" stroke-width="5"/>')
     b.append(T(160, 2560, "『매수 의견만 있는 나라』", 48, T5, 800))
@@ -140,8 +192,8 @@ def book5():
     b = []; frame5(b, 3)
     b.append(T(160, 560, "그래서 의견 칸 말고", 92, T5, 900))
     b.append(T(160, 700, "가정 칸을 봅니다", 92, T5, 900))
-    b.append(R(160, 860, 1840, 760, "#11161D", E5, 5)); b.append(R(160, 860, 1840, 20, R5))
-    b.append(T(240, 1000, "TARGET PRICE", 48, D5, 500, font=MONO, ls=8))
+    b.append(R(160, 860, 1840, 760, "#11161D", E5, 5))
+    b.append(T(240, 1000, "목표주가", 52, S5, 600))
     b.append(T(240, 1200, "100,000", 170, T5, 700, font=MONO))
     b.append(T(240, 1360, "= EPS 5,000 × PER", 76, S5, 500, font=MONO))
     b.append(T(240 + 76 * 0.6 * 19, 1360, "20.0x", 76, R5, 700, font=MONO))
@@ -165,7 +217,7 @@ def book5():
 
     b = []; frame5(b, 5)
     b.append(T(160, 520, "AI에게는 요약 대신 네 칸", 84, T5, 800))
-    b.append(R(160, 640, 1840, 1000, "#11161D", E5, 5)); b.append(T(240, 740, "AI  ›  PROMPT", 44, R5, 700, font=MONO, ls=8))
+    b.append(R(160, 640, 1840, 900, "#11161D", E5, 5)); b.append(T(240, 750, "AI에게 붙여 넣는 질문", 52, S5, 600))
     for k, (a, v, hot) in enumerate([("의견", "매수 유지, 8만 → 10만 원", False), ("근거", "3분기 영업이익 410억 원", False), ("가정", "매출 13% 성장 · 이익률 14.2% · PER 20배", True), ("위험", "리포트에 언급 없음", False)]):
         y = 900 + k * 180
         b.append(T(240, y, a, 60, D5, 800)); b.append(T(460, y, v, 58, R5 if hot else T5, 800 if hot else 600))

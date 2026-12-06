@@ -257,3 +257,6 @@ p.tnote{margin:-1mm 0 4mm;text-align:right;font-family:"Noto Sans CJK KR";font-s
 .infobox .iblabel{page-break-after:avoid}
 .infobox li{page-break-inside:avoid}
 .rulecard .rc-sec{page-break-inside:avoid}
+
+/* 열 6개 이상 표: 쪽 밖으로 넘치지 않게(2026-12-06) */
+table.gtbl.wide{font-size:7.8pt;table-layout:fixed} table.gtbl.wide th,table.gtbl.wide td{padding:1.6mm 1.4mm;white-space:normal} table.gtbl.wide .kw{white-space:normal}

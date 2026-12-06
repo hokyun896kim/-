@@ -177,6 +177,7 @@ def render(write=True):
                     else: cs+=f'<td>{esc(c)}</td>'
                 trs.append(f'<tr>{cs}</tr>')
             dense=" dense" if len(rows)>=8 else ""          # 긴 표는 촘촘하게(책별 CSS에서만 적용)
+            if max(len(r) for r in rows)>=6: dense+=" wide"   # 열이 많은 표 — 글자를 줄이고 칸 안에서 음절 줄바꿈 허용
             parts.append(f'<table class="gtbl{dense}">{"".join(trs)}</table>')
         elif t=='cards':
             body="".join(f'<div class="card"><span class="cidx">{i}</span><h4>{esc(x[0])}</h4>'

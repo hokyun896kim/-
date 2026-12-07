@@ -18,7 +18,7 @@ AI와 한 번**
 
 # 이 책을 읽기 전에
 
-이 책에 나오는 상황·인물·회사·숫자는 모두 설명을 위해 꾸민 가상의 것입니다. 장마다 실린 연습 대화는 저자가 AI(Claude)와 실제로 한 줄씩 주고받은 기록입니다. 연습자 쪽 대사는 설명을 위해 쓴 가상의 대사이고, 상대역과 복기 쪽 대사는 AI가 답한 원문을 그대로 옮겼습니다(줄인 곳은 '…'로 표시).
+이 책에 나오는 상황·인물·회사·숫자는 모두 설명을 위해 꾸민 가상의 것입니다. 장마다 실린 연습 대화는 저자가 AI(Claude)와 실제로 한 줄씩 주고받은 기록입니다. 연습자 쪽 대사는 설명을 위해 쓴 가상의 대사이고 상대역과 복기 쪽 대사는 AI가 답한 원문을 그대로 옮겼습니다(줄인 곳은 '…'로 표시).
 
 법과 제도에 관한 설명은 표시한 기준일의 법령 원문을 따랐습니다. 법령은 바뀔 수 있고 사람마다 사정이 다르니, 실제 계약이나 분쟁에서는 국가법령정보센터의 현행 조문과 공식 상담 창구, 전문가의 도움을 받으시기 바랍니다.
 
@@ -63,7 +63,7 @@ full = main + "\n# 부록\n\n" + "\n\n".join(apx[k] for k in "ABCDE" if k in apx
 
 errs = []
 for n, l in enumerate(full.splitlines(), 1):
-    if l.startswith(("|", "`", "#")): continue
+    if l.startswith(("|", "`", "#")) or re.match(r"^\**(연습자|상대역|복기|나|형|팀장|친구|면접관|상담원|집주인|구매자|인사팀장|동료)[^:：]{0,12}[:：]", l): continue   # 기록 원문 대사 줄은 그대로 둔다
     lq = re.sub(r"“[^”]*”|\"[^\"]*\"|‘[^’]*’|<!--.*?-->", "", l)
     for mm in re.finditer(r"\S*(?:고|며|지만|면서|아서|어서),", lq):
         errs.append(f"{n}: 연결어미 뒤 쉼표 '{mm.group(0)}'")
@@ -74,9 +74,12 @@ for n, l in enumerate(full.splitlines(), 1):
 chs = [int(x) for x in re.findall(r"(?m)^# (\d+)장\.", full)]
 if chs != list(range(1, len(chs) + 1)): errs.append(f"장 번호: {chs}")
 for blk in re.split(r"(?m)^# (?=\d+장\.)", main)[1:]:
-    c = blk.split("\n# 에필로그")[0].count("아니라")
+    b = re.split(r"\n#\s+에필로그", blk)[0]
+    b = "\n".join(re.sub(r"“[^”]*”|\"[^\"]*\"", "", x) for x in b.splitlines() if not x.startswith("|") and not re.match(r"^\**(연습자|상대역|복기)", x))
+    c = b.count("아니라")
     if c > 1: errs.append(f"{blk[:16].strip()}: '아니라' {c}회")
-print(f"장 {len(chs)}개 · 그림 {len(re.findall(r'build/img/ig7_', full))}개 · 부록 D 문장 {nq}개 · 본문 {len(re.sub(r'\s', '', main)):,}자 · 빠진 부록 {missing}")
+nfig = len(re.findall(r"build/img/ig7_", full)); nchar = len(re.sub(r"\s", "", main))
+print(f"장 {len(chs)}개 · 그림 {nfig}개 · 부록 D 문장 {nq}개 · 본문 {nchar:,}자 · 빠진 부록 {missing}")
 if errs: print("검사 실패:"); print("\n".join(errs[:80])); sys.exit(1)
 if "--check-only" not in sys.argv:
     if SRC.exists() and "\n# 부록\n" in SRC.read_text(encoding="utf-8") and "--force" not in sys.argv:

@@ -18,7 +18,7 @@ SUBTITLE="연봉 협상부터 전세 조건, 거절과 사과까지 — 어려�
 KEYLINE="상대는 무엇을 원하나?"
 PROJECT="호차차"; AUTHOR="호차차"; EMAIL="morningstar8590@kakao.com"
 PUBDATE="2027-02-15"   # 가값 — 저자 확정 필요(등록 전)
-PUBDATE_KO="2027년 2월 15일"   # 가값 — 저자 확정 필요   # 유페이퍼 검수 예시 표기(연·월·일 모두)
+PUBDATE_KO="2027년 2월 15일"   # 가값 — 저자 확정 필요. 유페이퍼 검수 예시 표기(연·월·일 모두)
 EPUB_VERSION="epub2"   # 유페이퍼는 EPUB 2.0만 받음
 PUBLISHER="유페이퍼"; PRICE="8,900원"   # 유페이퍼 검수: 판권·표지·등록정보 일치
 COVER="book7_cover.png"
@@ -58,10 +58,10 @@ READKEY="이 책의 질문은 하나입니다. 상대는 무엇을 원하나."
 READGUIDE="프롤로그와 1부의 연습법을 먼저 읽고, 2~4부는 앞둔 대화와 가까운 장부터 펼쳐도 됩니다. 5부와 부록 양식은 실제 대화 전날 한 번씩 보세요."
 # 부(部) 표지에 들어갈 ‘한 줄 요약’ — 그 부 전체를 한 문장으로
 PART_SUM={
- 1:"AI는 그냥 두면 금방 져 주는 착한 상대역이다. 카드 한 장과 세 번의 연습, 한 번의 복기로 제대로 된 상대역을 세운다.",
+ 1:"그냥 두면 금방 져 주는 AI를 상대역 카드 한 장, 세 번의 연습, 한 번의 복기로 제대로 된 상대역으로 세운다.",
  2:"연봉·전세·중고거래·환불처럼 숫자와 조건이 오가는 대화는 기준 숫자와 물러설 선을 먼저 정하고 연습한다.",
- 3:"거절·피드백·가족과 돈 이야기·사과처럼 관계가 걸린 대화는 이기는 말보다 관계를 지키며 할 말을 하는 연습이다.",
- 4:"면접과 발표 질문처럼 평가받는 대화는 꼬리 질문을 버티는 연습이다. AI 상대역이 정말 금방 져 주는지도 직접 센다.",
+ 3:"거절·피드백·가족과 돈 이야기·사과처럼 관계가 걸린 대화에서 할 말을 하면서도 관계를 지키는 연습을 한다.",
+ 4:"면접과 발표 질문에서 꼬리 질문을 버티는 연습을 하고, AI 상대역이 정말 금방 져 주는지 직접 센다.",
  5:"실제 자리에는 대본이 아니라 카드 한 장을 들고 가고, 대화가 끝난 뒤 10분 복기로 다음 연습을 잇는다.",
 }
 CH2_FIGURE={}; CH2_FIGURE2={}; ROUTE=set(); FIG_AT={}   # 4권 그림은 추후 데이터 계약형 생성기로
@@ -115,7 +115,7 @@ def _render_blocks(blocks):
         if re.match(r'^[-*]\s+', s):
             E.append(('bullets',[clean(x) for x in re.findall(r'(?m)^[-*]\s+(.+)$',s)])); continue
         if s.startswith('>'):
-            E.append(('prompt', clean(re.sub(r'(?m)^>\s?','',s)), 'AI에게 이렇게 묻습니다')); continue
+            E.append(('prompt', clean(re.sub(r'(?m)^>\s?','',s)), 'AI에게 보내는 말')); continue
         E.append(('para', clean(s), False))
     return E
 
@@ -274,6 +274,6 @@ def _appendix(md):
         if re.search(r'(?m)^\d+\.\s', s):
             E.append(('numlist',[(nn,clean(x)) for nn,x in re.findall(r'(?m)^(\d+)\.\s+(.+)$',s)])); continue
         if s.startswith('>'):
-            E.append(('prompt', clean(re.sub(r'(?m)^>\s?','',s)), 'AI에게 이렇게 묻습니다')); continue
+            E.append(('prompt', clean(re.sub(r'(?m)^>\s?','',s)), 'AI에게 보내는 말')); continue
         E.append(('para', clean(s), False))
     return E

@@ -90,7 +90,7 @@ def save(name, W, H, body, grid=False):
     return out
 
 def head(b, kind, title, y=96):
-    b.append(T(80, y, kind, size=34, fill=MUTE, w=700, ls=4))
+    b.append(T(80, y, kind, size=36, fill=MUTE, w=700, ls=4))
     b.append(T(80, y + 84, title, "title", INK, 700))
     b.append(L(80, y + 124, 2320, y + 124, INK, 3))
     return y + 210

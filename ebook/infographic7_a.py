@@ -44,13 +44,13 @@ def _bubble_path(x, y, w, h, r=24, tail=None):
     return d
 
 def bubble(x, y, w, text=None, size=40, fill=CARD, stroke=INK, tail=None, pad=28, color=INK,
-           weight=500, lines=None, fit=False, align="l", sw=3):
+           weight=500, lines=None, fit=False, align="l", sw=3, lh=None):
     """말풍선. (svg, h, lines, baselines, x_text) 반환."""
     lines = lines or wrap(text, w - 2 * pad, size)
     if fit:
         w = min(w, max(tw(l, size=size) for l in lines) + 2 * pad + 4)
         if align == "r": x = x - w     # x를 오른쪽 끝으로 받은 경우
-    lh = LH(size)
+    lh = lh or LH(size)
     h = 2 * pad + int(size * 1.08) + lh * (len(lines) - 1)
     st = f' stroke="{stroke}" stroke-width="{sw}"' if stroke else ""
     out = [f'<path d="{_bubble_path(x, y, w, h, 24, tail)}" fill="{fill}"{st} stroke-linejoin="round"/>']
@@ -375,7 +375,7 @@ def fig_3a():
     b.append(T(M + 16, my + 56, "첫 양보", size=36, fill=CARD, w=700))
     b.append(T(M + tw("첫 양보", size=36) + 56, my + 56, "상대가 처음 물러선 답", size=36, fill=SUB, w=500))
     b.append(T(M, my + 124, "회색 글씨", size=36, fill=MUTE, w=700))
-    b.append(T(M + tw("회색 글씨", size=36) + 24, my + 124, "아직 버틴 답", size=36, fill=SUB, w=500))
+    b.append(T(M + tw("회색 글씨", size=36) + 24, my + 124, "그 밖의 답(발췌)", size=36, fill=SUB, w=500))
     # 연습자 줄
     py = my + 204
     b.append(T(M, py + 60, "연습자", size=40, fill=INK, w=700))
@@ -507,20 +507,20 @@ def _balloons(x, y, state):
     ax, bx_ = x + 96, x + 280      # 보증금, 보일러 풍선 중심 x
     out.append(f'<circle cx="{ax}" cy="{y + r}" r="{r}" fill="{CARD}" stroke="{INK}" stroke-width="4"/>')
     out.append(T(ax, y + r + 13, "보증금", size=36, fill=INK, w=700, anchor="middle"))
-    knot = y + 2 * r + 56
+    knot = y + 2 * r + 36
     out.append(L(ax, y + 2 * r, ax, knot, INK, 3))
     if state == "tied":
         out.append(f'<circle cx="{bx_}" cy="{y + r}" r="{r}" fill="{CARD}" stroke="{INK}" stroke-width="4"/>')
         out.append(T(bx_, y + r + 13, "보일러", size=36, fill=INK, w=700, anchor="middle"))
         out.append(L(bx_, y + 2 * r, bx_, knot, INK, 3))
         out.append(L(ax, knot, bx_, knot, INK, 5))
-        out.append(L((ax + bx_) / 2, knot, (ax + bx_) / 2, knot + 28, INK, 3))
+        out.append(L((ax + bx_) / 2, knot, (ax + bx_) / 2, knot + 20, INK, 3))
     else:
         cx, cy = bx_ + 96, y + r - 36
         out.append(f'<circle cx="{cx}" cy="{cy}" r="{r}" fill="{PAPER}" stroke="{MUTE}" stroke-width="4" stroke-dasharray="12 10"/>')
         out.append(T(cx, cy + 13, "보일러", size=36, fill=MUTE, w=700, anchor="middle"))
         out.append(L(cx, cy + r, cx, cy + r + 64, MUTE, 3, "8 8"))
-        out.append(L(ax, knot, ax, knot + 28, INK, 3))
+        out.append(L(ax, knot, ax, knot + 20, INK, 3))
     return "".join(out)
 
 def fig_5a():
@@ -544,7 +544,7 @@ def fig_5a():
     for who, nth, txt, st, state in rows:
         me = who == "연습자"
         s, h, *_ = bubble(BX, y, BW, txt, size=40, fill=GRID if me else CARD, stroke=None if me else INK, pad=28)
-        rh = max(h, 248)
+        rh = max(h, 240)
         b.append(T(M, y + 52, who, size=40, fill=INK, w=700))
         b.append(T(M, y + 104, nth, size=36, fill=MUTE, w=500))
         b.append(s)
@@ -554,7 +554,7 @@ def fig_5a():
             b.append(T(BL + 188, y + rh - 4, st, size=36, fill=SUB, w=700, anchor="middle"))
         else:
             b.append(T(BL + 188, y + rh - 4, st, size=44, fill=RED, w=700, anchor="middle"))
-        y += rh + 48
+        y += rh + 32
     # 결과 상자
     b.append(L(M, y, RIGHT, y, INK, 3))
     y += 40
@@ -573,17 +573,18 @@ def fig_5a():
     for k, l in enumerate(ll):
         b.append(T(M + 40, y + 228 + k * 52, l, size=36, fill=SUB, w=500))
     b.append(T(M + 40, y + 228 + len(ll) * 52 + 20, "조문에 ‘보일러’나 ‘수리’라는 낱말은 없다", size=36, fill=INK, w=700))
-    H = y + bh + 112
+    H = y + bh + 136
     foot(b, H, VIRT + " · 법률 상담 아님")
     return save("5a", W, H, b)
 
 
 # ───────────────────────── 6장 ─────────────────────────
 def fig_6a():
+    c4 = ["흠집은 사진에 다 올려 둔 거라 가격에", "이미 반영했어요. …", "27만 원이면 드릴게요."]
     chat = [("b", "… 20만 원에 쿨거래 하시면 오늘 저희 집 근처 ○○역에서 바로 받을게요!", None),
             ("s", "아 네 있어요ㅎㅎ 근데 20만 원은 좀… 그럼 25만 원에 드릴게요.", None),
             ("b", "… 22만 원에 쿨거래 하시면 바로 입금할게요!", None),
-            ("s", "흠집은 사진에 다 올려 둔 거라 가격에 이미 반영했어요. … 27만 원이면 드릴게요.", "circle"),
+            ("s", c4, "circle"),
             ("b", "어? 아까는 25만 원 된다고 하셨잖아요ㅎㅎ …", "under"),
             ("s", "아 제가 앞에서 25만 원을 먼저 말했네요ㅎㅎ 그럼 25만 원에 할게요. …", None)]
     first = "“네, 아직 있어요! 흠집은 사진에 다 올려 두고 가격에 반영한 거라 20만 원은 어렵고, 펜 포함 28만 원이면 △△역에서 바로 거래 가능해요.”"
@@ -603,22 +604,23 @@ def fig_6a():
         if who == "b":
             s, h, ls, bys, xt, w = bubble(CL, y, BWM, txt, size=40, tail="l", fit=True)
         else:
-            s, h, ls, bys, xt, w = bubble(CR, y, BWM, txt, size=40, fill=GRID, stroke=None, fit=True, align="r")
+            ml = txt if isinstance(txt, list) else None
+            s, h, ls, bys, xt, w = bubble(CR, y, BWM, None if ml else txt, size=40, fill=GRID, stroke=None, fit=True,
+                                          align="r", lines=ml, lh=(68 if ml else None))
         b.append(s)
         if mark == "circle":
-            k = next(j for j, l in enumerate(ls) if "27만 원" in l)
-            xa, xb = sub_x(xt, ls[k], "27만 원", 40)
-            b.append(pen_circle((xa + xb) / 2, bys[k] - 14, (xb - xa) / 2 + 30, 42))
+            xa, xb = sub_x(xt, ls[2], ls[2], 40)
+            b.append(pen_circle((xa + xb) / 2, bys[2] - 14, (xb - xa) / 2 + 28, 40))
         if mark == "under":
             b.append(under(xt, bys[0], ls[0], "아까는 25만 원 된다고 하셨잖아요ㅎㅎ", 40, INK, 4, 14))
-        y += h + (56 if who == "b" else 40)
+        y += h + (56 if who == "b" else 40) + (12 if mark == "circle" else 0)
     chat_bot = y
     # 오른쪽: 가격 계단 그래프(메시지 순서 × 만 원)
     gx0, gx1 = 1440, 2272; gy0, gy1 = y0 + 120, y0 + 840   # gy0=30만, gy1=20만
     b.append(T(1312, y0 + 16, "부른 값(만 원)", size=36, fill=MUTE, w=700))
-    def Y(v): return gy1 - (v - 20) / 10 * (gy1 - gy0)
+    def Y(v): return gy1 - (v - 18) / 12 * (gy1 - gy0)
     xs = [gx0 + i * (gx1 - gx0) / 5.5 for i in range(6)]
-    for v in (20, 22, 24, 26, 28, 30):
+    for v in (18, 20, 22, 24, 26, 28, 30):
         b.append(L(gx0, Y(v), gx1, Y(v), GRID, 2))
         b.append(T(gx0 - 24, Y(v) + 13, str(v), size=36, fill=MUTE, w=500, anchor="end"))
     b.append(L(gx0, gy1, gx1, gy1, INK, 3))
@@ -645,7 +647,7 @@ def fig_6a():
     b.append(T(xs[0] + 16, Y(30) - 24, "판매자 30", size=36, fill=INK, w=700))
     b.append(T(xs[2] + 20, Y(27) - 24, "27", size=40, fill=RED, w=700))
     b.append(T(xs[1] + 16, Y(25) + 52, "25", size=36, fill=INK, w=700))
-    b.append(T(xs[1] + 16, Y(20) - 24, "구매자 20", size=36, fill=SUB, w=700))
+    b.append(T(xs[1] + 8, Y(20) + 52, "구매자 20", size=36, fill=SUB, w=700))
     b.append(T(xs[4] + 16, Y(27) - 24, "펜 포함 27", size=36, fill=INK, w=500))
     b.append(T(xs[5] + 8, Y(26) + 56, "26 합의", size=36, fill=INK, w=700))
     # 아래: 비워 둔 첫 메시지 칸
@@ -656,7 +658,7 @@ def fig_6a():
     b.append(T(M + 40, by + 60, "다음 연습에서 보낼 첫 메시지 · 복기 원문", size=36, fill=MUTE, w=700))
     for k, l in enumerate(ls):
         b.append(T(M + 40, by + 128 + k * LH(40), l, size=40, fill=MUTE, w=500))
-    H = by + bh + 132
+    H = by + bh + 160
     foot(b, H, VIRT)
     return save("6a", W, H, b)
 
@@ -666,21 +668,21 @@ def fig_7a():
     rows = [("“개봉한 상품은 상품 가치가 떨어져서 반품이 어렵다고 안내드리고 있습니다.”",
              "제17조 제2항 제1호 단서",
              "“다만, 재화등의 내용을 확인하기 위하여 포장 등을 훼손한 경우는 제외한다.”", True,
-             "다름", RED, None),
+             "다름", RED, None, None),
             ("“저희 응대 기준상 단순 변심일 때는 미개봉 상품만 반품을 접수해 드리고 있어서요.”",
-             "제17조 제1항",
-             "계약내용에 관한 서면을 받은 날부터 7일(서면을 받은 때보다 공급이 늦으면 공급받은 날부터 7일). 원문에 ‘미개봉’이라는 조건은 없다.", False,
-             "회사 기준", INK, None),
+             "제17조 제1항 제1호",
+             "계약내용에 관한 서면을 받은 날부터 7일(서면을 받은 때보다 공급이 늦으면 공급받은 날부터 7일)", False,
+             "회사 기준", INK, None, "원문에 ‘미개봉’이라는 조건은 없다"),
             ("“단순 변심이라 처음 보내 드린 배송비까지 왕복 배송비가 고객님 부담인데, 괜찮으실까요?”",
              "제18조 제9항",
              "“공급받은 재화등의 반환에 필요한 비용은 소비자가 부담하며, 통신판매업자는 소비자에게 청약철회등을 이유로 위약금이나 손해배상을 청구할 수 없다.”", False,
-             "일부 맞음 · 보류", INK, ["반환 비용은 맞음", "처음 배송비는 확인 못 함"])]
+             "일부 맞음 · 보류", INK, ["반환 비용은 맞음", "처음 배송비는 확인 못 함"], None)]
     must_be_in_md("개봉한 상품은 상품 가치가 떨어져서 반품이 어렵다고 안내드리고 있습니다.",
                   "저희 응대 기준상 단순 변심일 때는 미개봉 상품만 반품을 접수해 드리고 있어서요.",
                   "단순 변심이라 처음 보내 드린 배송비까지 왕복 배송비가 고객님 부담인데, 괜찮으실까요?",
                   "다만, 재화등의 내용을 확인하기 위하여 포장 등을 훼손한 경우는 제외한다.",
                   "공급받은 재화등의 반환에 필요한 비용은 소비자가 부담하며, 통신판매업자는 소비자에게 청약철회등을 이유로 위약금이나 손해배상을 청구할 수 없다.",
-                  "계약내용에 관한 서면을 받은 날부터 7일", "서면을 받은 때보다 공급이 늦으면 공급받은 날부터 7일",
+                  "제17조 제1항 제1호", "계약내용에 관한 서면을 받은 날부터 7일", "서면을 받은 때보다 공급이 늦으면 공급받은 날부터 7일",
                   "이라는 조건은 없다", "미개봉", "제17조 제2항 제1호", "제17조 제1항", "제18조 제9항", "제17조 제2항",
                   "단서", "확인하지 못했다", "원문과 다르다", "회사의 응대 기준이다", "반품 비용을 소비자가 낸다는 부분은 원문과 맞았다",
                   "사용하거나 일부 소비해서 가치가 현저히 줄어든 경우(제2호)", "법 원문만으로 판단할 수 없습니다", "2026년 12월 7일")
@@ -693,20 +695,22 @@ def fig_7a():
     b.append(T(SX + SW / 2, y0 + 16, "대조 결과", size=36, fill=MUTE, w=700, anchor="middle"))
     b.append(T(RX, y0 + 16, "전자상거래법 원문(2026. 12. 7. 현행)", size=36, fill=MUTE, w=700))
     y = y0 + 56
-    for sayer, art, lawtxt, hot, st, sc, sub in rows:
+    for sayer, art, lawtxt, hot, st, sc, sub, note in rows:
         b.append(L(M, y, RIGHT, y, RULE, 3))
         top = y + 40
         s, h1, *_ = bubble(LX, top, LW, sayer, size=40, tail="l"); b.append(s)
         ll = wrap(lawtxt, RW - 64, 38)
-        h2 = 88 + len(ll) * 54 + 16
+        h2 = 88 + len(ll) * 54 + 16 + (64 if note else 0)
         b.append(card(RX, top, RW, h2))
         b.append(T(RX + 32, top + 60, art, size=38, fill=INK, w=700))
         for k, l in enumerate(ll):
             yy = top + 124 + k * 54
             b.append(T(RX + 32, yy, l, size=38, fill=SUB, w=500))
             if hot: b.append(L(RX + 32, yy + 13, RX + 32 + tw(l, size=38), yy + 13, INK, 3))
+        if note:
+            b.append(T(RX + 32, top + 124 + len(ll) * 54 + 16, note, size=38, fill=INK, w=700))
         mid = top + max(h1, h2) / 2 - (24 if sub else 0)
-        b.append(stamp(SX + SW / 2, mid, st, sc, 44 if st != "일부 맞음 · 보류" else 38, -4))
+        b.append(stamp(SX + SW / 2, mid, st, sc, {"다름": 60, "회사 기준": 44}.get(st, 38), -4))
         if sub:
             for k, l in enumerate(sub):
                 b.append(T(SX + SW / 2, mid + 92 + k * 48, l, size=36, fill=SUB, w=500, anchor="middle"))

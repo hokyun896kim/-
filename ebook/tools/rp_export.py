@@ -14,6 +14,7 @@ for line in open(src, encoding="utf-8"):
     if role == "user":
         t = c if isinstance(c, str) else " ".join(x.get("text", "") for x in (c or []) if isinstance(x, dict) and x.get("type") == "text")
         if "<system-reminder>" in t[:40] or not t.strip(): continue
+        if "[사용자 메시지]" not in t: continue        # 하네스 안내문 등 연습 대사가 아닌 메시지는 뺀다
         t = re.sub(r"^.*\[사용자 메시지\]\s*", "", t, flags=re.S)
         t = re.sub(r"\s*Address this before completing your current task\.?\s*$", "", t).strip()
         turns.append(("사용자", t))

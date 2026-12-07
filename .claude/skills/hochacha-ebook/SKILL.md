@@ -23,6 +23,8 @@ description: Use when planning, writing, designing, building, checking or publis
 | 본문 PDF | `ebook/build_preview.py` | `cd ebook && BOOK=contentN python build_preview.py` |
 | DOCX / EPUB / 미리보기 | `build_docx.py` / `build_epub.py` / `sample_pdf.py` | 같은 방식 |
 | 집필 중 초고 PDF | `ebook/build_draft.py` | `cd ebook && python3 build_draft.py 4` |
+| 대화 연습 책(book7) 원고 조립·검사 | `ebook/tools/assemble7.py` | 부별 초고(plans/book7_drafts) → source/book7.md, 부록 D 자동 수집, 쉼표·대구 검사(조립 후엔 book7.md가 원본) |
+| AI 상대역 연습 기록 | `ebook/tools/rp_export.py` | 상대역 에이전트 대화 기록(JSONL)에서 연습 대화 원문을 md로 추출 — 상대역은 별도 에이전트, 연습자 대사는 한 줄씩 보낸다(다음 대사를 미리 보지 않게) |
 | 6권 원고 조립·검사 | `ebook/tools/assemble6.py` | 부별 초고(plans/book6_drafts) → source/book6.md, 부록 B 질문 자동 수집, 쉼표·대구·실명 검사(조립 후엔 book6.md가 원본) |
 | 조판 감사 | `ebook/tools/layout_audit.py` | `cd ebook && python3 tools/layout_audit.py` — 빈 쪽·금칙·벌어진 줄·꼬리줄·쪽 넘는 박스 |
 | **출간 게이트** | `scripts/check_publish.py` | `python3 .claude/skills/hochacha-ebook/scripts/check_publish.py N` |

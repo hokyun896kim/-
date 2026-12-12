@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T16:51:40+00:00",
+  "generated_at": "2026-12-12T23:44:52+00:00",
   "provider": "yahoo",
   "period": "max",
   "benchmark": "SPY",
@@ -92,7 +92,7 @@
       ],
       "n_symbols": 80,
       "start": "1962-01-02",
-      "end": "2026-12-04",
+      "end": "2026-12-11",
       "stride": "horizon과 동일(비중첩)",
       "verdict": "❌ 예측력 없음 — IC -0.027 (t=-1.98), 유의하지 않음. 이 점수로 매매하면 안 됩니다.",
       "warnings": [
@@ -122,7 +122,7 @@
               "mean_excess": 0.746,
               "median_excess": 0.518,
               "hit_rate": 53.0,
-              "mean_raw": 1.478,
+              "mean_raw": 1.479,
               "mean_demeaned": 0.069,
               "hit_rate_demeaned": 48.4
             },
@@ -140,7 +140,7 @@
               "label": "보유 (40~60)",
               "n": 10006,
               "mean_excess": 0.706,
-              "median_excess": 0.301,
+              "median_excess": 0.3,
               "hit_rate": 52.1,
               "mean_raw": 1.649,
               "mean_demeaned": 0.083,
@@ -324,7 +324,7 @@
       ],
       "n_symbols": 80,
       "start": "1962-01-02",
-      "end": "2026-12-04",
+      "end": "2026-12-11",
       "stride": "horizon과 동일(비중첩)",
       "verdict": "⚠️ 음(−)의 예측력 — IC -0.032 (t=-2.11). 점수가 높을수록 오히려 덜 올랐습니다. 신호를 뒤집어야 합니다.",
       "warnings": [
@@ -556,7 +556,7 @@
       ],
       "n_symbols": 80,
       "start": "1962-01-02",
-      "end": "2026-12-04",
+      "end": "2026-12-11",
       "stride": "horizon과 동일(비중첩)",
       "verdict": "❌ 예측력 없음 — IC +0.027 (t=+1.76), 유의하지 않음. 이 점수로 매매하면 안 됩니다.",
       "warnings": [

@@ -134,7 +134,7 @@ def render_elements():
             rows="".join(f'<tr><th>{esc(k)}</th><td>{esc(v)}</td></tr>' for k,v in el[1])
             out.append(f'<h1>판권</h1><section class="colophon"><table>{rows}</table>'
                        f'<p class="crights">© {esc(C.AUTHOR)}. 무단 복제·전재·배포를 금합니다.</p>'
-                       f'<p class="cnote">본 전자책은 특정 종목의 매수·매도 권유나 수익 보장을 위한 것이 아니며, 투자 교육·실전 기록을 목적으로 합니다. 투자의 최종 판단과 책임은 독자 본인에게 있습니다.</p></section>')
+                       f'<p class="cnote">{esc(getattr(C,"COLOPHON_NOTE","본 전자책은 특정 종목의 매수·매도 권유나 수익 보장을 위한 것이 아니며, 투자 교육·실전 기록을 목적으로 합니다. 투자의 최종 판단과 책임은 독자 본인에게 있습니다."))}</p></section>')
     return "\n".join(out)
 
 def theme_css():
@@ -173,7 +173,7 @@ def build():
         "lang: ko\n"
         f'date: "{_pubdate()}"\n'
         f'publisher: "{getattr(C,"PUBLISHER",C.AUTHOR)}"\n'
-        f'rights: "© {C.AUTHOR}. 무단 복제·전재·배포 금지. 투자 교육·실전 기록 목적(투자 권유·수익 보장 아님)."\n'
+        f'rights: "© {C.AUTHOR}. 무단 복제·전재·배포 금지. {getattr(C,"RIGHTS_NOTE","투자 교육·실전 기록 목적(투자 권유·수익 보장 아님).")}"\n'
         f'description: "{getattr(C,"DESCRIPTION","AI 투자 루틴과 개인투자자의 판단 구조화 기록 — "+C.SUBTITLE)}"\n'
         + "subject:\n"+"".join(f"  - {k}\n" for k in getattr(C,"KEYWORDS",["AI 투자","주식투자","투자 루틴","섹터 분석","포트폴리오","개인투자자"]))
         + "---\n", encoding="utf-8")

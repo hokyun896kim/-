@@ -25,13 +25,14 @@ description: Use when planning, writing, designing, building, checking or publis
 | 집필 중 초고 PDF | `ebook/build_draft.py` | `cd ebook && python3 build_draft.py 4` |
 | 대화 연습 책(book7) 원고 조립·검사 | `ebook/tools/assemble7.py` | 부별 초고(plans/book7_drafts) → source/book7.md, 부록 D 자동 수집, 쉼표·대구 검사(조립 후엔 book7.md가 원본) |
 | AI 상대역 연습 기록 | `ebook/tools/rp_export.py` | 상대역 에이전트 대화 기록(JSONL)에서 연습 대화 원문을 md로 추출 — 상대역은 별도 에이전트, 연습자 대사는 한 줄씩 보낸다(다음 대사를 미리 보지 않게) |
+| 크몽판(A4) 빌드 | `ebook/tools/kmong.py [시리즈번호…]` | 유페이퍼 원고를 크몽 기준(A4·12pt·줄 간격 1.5·여백 25.4mm)으로 다시 조판, 장·부를 이어 싣고, 워터마크·마지막 쪽 저작권 안내·수정 제한(AES-256, 인쇄만 허용) 적용, 미리보기 PNG 5장, 메인이미지 652×488(`tools/kmong_thumb.py`), 비텍스트 비율 점검표를 publish/kmong/에 만든다. 등록 안내는 publish/kmong/README.md |
 | 6권 원고 조립·검사 | `ebook/tools/assemble6.py` | 부별 초고(plans/book6_drafts) → source/book6.md, 부록 B 질문 자동 수집, 쉼표·대구·실명 검사(조립 후엔 book6.md가 원본) |
 | 조판 감사 | `ebook/tools/layout_audit.py` | `cd ebook && python3 tools/layout_audit.py` — 빈 쪽·금칙·벌어진 줄·꼬리줄·쪽 넘는 박스 |
 | **출간 게이트** | `scripts/check_publish.py` | `python3 .claude/skills/hochacha-ebook/scripts/check_publish.py N` |
 | 등록 서류 | `ebook/publish/bookN/등록정보.md` | — |
 
 WeasyPrint는 69.0 고정(70은 목차 쪽번호가 0이 됨). 69는 `word-break:keep-all`을 무시해 한글을 글자 사이에서 끊으므로 `build_preview.keep_words`가 어절을 묶고 벌어진 줄만 음절 단위로 나눈다.
-컨테이너가 초기화되면: `python3 -m pip install weasyprint==69.0 pypdf cairosvg python-docx && python3 -m pip install --ignore-installed pillow`, `apt-get install -y fonts-noto-cjk fonts-noto-cjk-extra fonts-nanum-extra epubcheck`(6권 손글씨), epubcheck가 jar 심볼릭 링크면 `/usr/local/bin/epubcheck`에 `java -jar /usr/share/java/epubcheck.jar "$@"` 래퍼. publish/ 아래 PDF·EPUB은 git에 없으니 다시 빌드해 복사한다.
+컨테이너가 초기화되면: `python3 -m pip install weasyprint==69.0 pypdf cairosvg python-docx && python3 -m pip install --ignore-installed pillow "cryptography>=42"(크몽판 암호화)`, `apt-get install -y fonts-noto-cjk fonts-noto-cjk-extra fonts-nanum-extra epubcheck`(6권 손글씨), epubcheck가 jar 심볼릭 링크면 `/usr/local/bin/epubcheck`에 `java -jar /usr/share/java/epubcheck.jar "$@"` 래퍼. publish/ 아래 PDF·EPUB은 git에 없으니 다시 빌드해 복사한다.
 
 ## 철칙
 1. **게이트 출력 없이 "올려도 됩니다"라고 말하지 않는다.** `check_publish.py`가 `통과`를 찍어야 한다. 근거 없는 "통과할 거예요"가 거절 두 번의 원인이었다.

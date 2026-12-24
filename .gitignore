@@ -19,3 +19,7 @@ data/*.parquet
 .vscode/
 ebook/build/opendart/
 ebook/build/prices/
+
+# 빌드 중간 산출물(크몽판 조판·워터마크 PDF, 쪽 분석 JSON, 빌드 로그)
+ebook/build/kmong_*
+ebook/build/*.log

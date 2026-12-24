@@ -9,7 +9,7 @@
 대본지 아이보리 + 무대 바닥 짙은 청록, 강조는 바닥의 살구색 X 테이프 하나.
 구도도 앞 책들(위 제목·아래 저자 한 줄)과 다르게: 위는 대본 한 장, 아래는 무대 바닥 위의 제목.
 상대역 대사는 실제 연습 기록 plans/book7_연습기록/02_재택요청_카드.md ‘상대역 3’ 첫 두 문장 그대로.
-필수 글자: 제목·부제·저자명·출판사명(유페이퍼)·시리즈. 산출: build/img/book7_cover.png (1240×1835), _2x
+필수 글자: 제목·부제·저자명·AI 활용 표시·출판사명(작가와)·시리즈. 산출: build/img/book7_cover.png (1240×1835), _2x
 """
 import pathlib, cairosvg
 from PIL import Image, ImageChops, ImageFont
@@ -97,10 +97,11 @@ def build():
     b.append(f'<path d="M300 3330 H2180" stroke="{IVORY2}" stroke-width="3" opacity=".6"/>')
     b.append(T(300, 3478, "호차차 지음", 72, IVORY, 700))
     aw = tw("호차차 지음", 72)
-    b.append(f'<path d="M{300 + aw + 40} 3424 V3484" stroke="{IVORY2}" stroke-width="4"/>')
-    b.append(T(300 + aw + 80, 3478, "유페이퍼", 52, IVORY2, 700, ls=4))
+    # 작가와 AI 활용 도서 기준: 표지의 저자명 뒤·인근에 AI 활용 정도를 따로 표시(AI는 저자로 적지 않음)
+    b.append(T(300 + aw + 44, 3478, "· 생성형 AI(Claude) 활용", 46, IVORY2, 500))
+    b.append(T(2180, 3478, "작가와", 52, IVORY2, 700, ls=4, anchor="end"))
 
-    # 유페이퍼 검수: 밝은 가장자리(위쪽 대본지)는 테두리선
+    # 밝은 가장자리(위쪽 대본지)는 테두리선
     b.append(f'<rect x="6" y="6" width="{W-12}" height="{H-12}" fill="none" stroke="{TEAL}" stroke-width="12"/>')
     svg = f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}">{"".join(b)}</svg>'
     big = IMG / "book7_cover_2x.png"

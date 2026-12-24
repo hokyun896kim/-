@@ -238,7 +238,7 @@ def build_one(num):
     blank = [p["no"] for p in counted if p["text"] < 0.02]
     size_mb = final.stat().st_size / 1e6
     res = {"num": num, "title": C.TITLE, "field": field, "pages": len(pages), "counted": len(counted),
-           "toc_pages": [p["no"] for p in toc], "nontext": round(nontext, 3), "nontext_strict": round(nontext_s, 3), "fig": round(figshare, 3), "tail": round(tailshare, 3), "pagedata": pages, "blank": blank,
+           "toc_pages": [p["no"] for p in pages if "toc" in p["kinds"]], "nontext": round(nontext, 3), "nontext_strict": round(nontext_s, 3), "fig": round(figshare, 3), "tail": round(tailshare, 3), "pagedata": pages, "blank": blank,
            "size_mb": round(size_mb, 1), "previews": [f"미리보기_{l}.png" for l, _ in shots],
            "pdf": final.name}
     rd = PdfReader(str(final))

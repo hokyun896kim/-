@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-26",
  "demo": false,
  "market": {
   "vix": 18.5,
   "vix_state": "—",
-  "spy3": -24.5,
-  "spy6": -45.3
+  "spy3": -27.9,
+  "spy6": -40.8
  },
  "sectors": [
   {
@@ -120,18 +120,18 @@
        }
       ]
      },
-     "rs3": -12.1,
-     "rs6": -12.3,
+     "rs3": -6.5,
+     "rs6": -10.0,
      "gap": 6.9,
      "gaplvl": "M",
-     "from_high": -64.6,
+     "from_high": -65.2,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": -571.4,
+     "inst_net": 781.2,
+     "foreign_pct": 9.6875,
+     "supply": "🟡 기관 매집(외국인 매도)"
     },
     {
      "tk": "009540.KS",
@@ -153,18 +153,18 @@
        }
       ]
      },
-     "rs3": -3.0,
-     "rs6": 6.3,
+     "rs3": 9.6,
+     "rs6": 15.8,
      "gap": 6.3,
      "gaplvl": "M",
-     "from_high": -46.4,
+     "from_high": -42.4,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": -1256.4,
+     "inst_net": 1663.3,
+     "foreign_pct": 32.59375,
+     "supply": "🟡 기관 매집(외국인 매도)"
     },
     {
      "tk": "010140.KS",
@@ -186,18 +186,18 @@
        }
       ]
      },
-     "rs3": -1.5,
-     "rs6": 2.8,
+     "rs3": 6.2,
+     "rs6": 5.2,
      "gap": 6.6,
      "gaplvl": "M",
-     "from_high": -53.7,
+     "from_high": -53.9,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": 363.9,
+     "inst_net": -66.2,
+     "foreign_pct": 28.640625,
+     "supply": "🟢 외국인 매집"
     },
     {
      "tk": "010620.KS",
@@ -262,18 +262,18 @@
        }
       ]
      },
-     "rs3": 21.1,
+     "rs3": 24.2,
      "rs6": 33.4,
      "gap": 3.6,
      "gaplvl": "L",
-     "from_high": -27.2,
+     "from_high": -30.1,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": -185.9,
+     "inst_net": 5671.3,
+     "foreign_pct": 5.44921875,
+     "supply": "🟡 기관 매집(외국인 매도)"
     },
     {
      "tk": "051910.KS",
@@ -295,18 +295,18 @@
        }
       ]
      },
-     "rs3": 24.1,
-     "rs6": 23.3,
+     "rs3": 31.7,
+     "rs6": 28.9,
      "gap": 6.3,
      "gaplvl": "M",
-     "from_high": -37.8,
+     "from_high": -39.0,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": -511.4,
+     "inst_net": 1156.2,
+     "foreign_pct": 36.0,
+     "supply": "🟡 기관 매집(외국인 매도)"
     },
     {
      "tk": "006400.KS",
@@ -328,18 +328,18 @@
        }
       ]
      },
-     "rs3": 11.7,
-     "rs6": 35.3,
+     "rs3": 10.0,
+     "rs6": 28.2,
      "gap": 8.1,
      "gaplvl": "H",
-     "from_high": -34.0,
+     "from_high": -40.0,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": 1282.3,
+     "inst_net": -3741.8,
+     "foreign_pct": 25.59375,
+     "supply": "🟢 외국인 매집"
     }
    ],
    "med": 40.7,
@@ -371,18 +371,18 @@
        }
       ]
      },
-     "rs3": 28.8,
-     "rs6": 44.0,
+     "rs3": 37.1,
+     "rs6": 50.2,
      "gap": 4.7,
      "gaplvl": "M",
-     "from_high": -39.9,
+     "from_high": -38.5,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": -5.6,
+     "inst_net": 105.3,
+     "foreign_pct": 11.1796875,
+     "supply": "🟡 기관 매집(외국인 매도)"
     },
     {
      "tk": "041510.KQ",
@@ -404,18 +404,18 @@
        }
       ]
      },
-     "rs3": 30.3,
-     "rs6": 54.3,
+     "rs3": 36.3,
+     "rs6": 67.6,
      "gap": 10.5,
      "gaplvl": "H",
-     "from_high": -36.0,
+     "from_high": -33.7,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": -230.2,
+     "inst_net": 526.4,
+     "foreign_pct": 28.171875,
+     "supply": "🟡 기관 매집(외국인 매도)"
     },
     {
      "tk": "035900.KQ",
@@ -437,18 +437,18 @@
        }
       ]
      },
-     "rs3": 43.0,
-     "rs6": 27.1,
+     "rs3": 52.4,
+     "rs6": 32.9,
      "gap": 12.0,
      "gaplvl": "H",
-     "from_high": -40.2,
+     "from_high": -38.6,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": -79.9,
+     "inst_net": 362.4,
+     "foreign_pct": 17.4375,
+     "supply": "🟡 기관 매집(외국인 매도)"
     },
     {
      "tk": "352820.KS",
@@ -470,18 +470,18 @@
        }
       ]
      },
-     "rs3": 27.0,
-     "rs6": 19.8,
+     "rs3": 40.7,
+     "rs6": 32.0,
      "gap": 7.0,
      "gaplvl": "M",
-     "from_high": -58.0,
+     "from_high": -56.2,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": -191.6,
+     "inst_net": 1354.5,
+     "foreign_pct": 18.03125,
+     "supply": "🟡 기관 매집(외국인 매도)"
     }
    ],
    "med": 40.2,
@@ -513,18 +513,18 @@
        }
       ]
      },
-     "rs3": 18.5,
-     "rs6": 23.7,
+     "rs3": 28.7,
+     "rs6": 30.4,
      "gap": 4.2,
      "gaplvl": "M",
-     "from_high": -44.8,
+     "from_high": -42.1,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": 81.1,
+     "inst_net": 199.2,
+     "foreign_pct": 22.71875,
+     "supply": "🟢 쌍끌이 매집(외국인+기관)"
     },
     {
      "tk": "008770.KS",
@@ -546,18 +546,18 @@
        }
       ]
      },
-     "rs3": 10.5,
-     "rs6": 6.0,
+     "rs3": 17.8,
+     "rs6": 16.2,
      "gap": 5.3,
      "gaplvl": "M",
-     "from_high": -49.6,
+     "from_high": -48.0,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": -71.8,
+     "inst_net": 42.5,
+     "foreign_pct": 18.4375,
+     "supply": "🟡 기관 매집(외국인 매도)"
     },
     {
      "tk": "069960.KS",
@@ -579,18 +579,18 @@
        }
       ]
      },
-     "rs3": 0.8,
-     "rs6": -17.0,
+     "rs3": 12.4,
+     "rs6": -16.1,
      "gap": 5.6,
      "gaplvl": "M",
-     "from_high": -62.8,
+     "from_high": -60.7,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": -90.9,
+     "inst_net": -43.4,
+     "foreign_pct": 25.78125,
+     "supply": "🔴 동반 순매도(이탈)"
     },
     {
      "tk": "023530.KS",
@@ -612,18 +612,18 @@
        }
       ]
      },
-     "rs3": -14.4,
-     "rs6": -17.0,
+     "rs3": -0.4,
+     "rs6": -16.1,
      "gap": 4.9,
      "gaplvl": "M",
-     "from_high": -65.0,
+     "from_high": -63.1,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": -14.2,
+     "inst_net": -190.3,
+     "foreign_pct": 14.3984375,
+     "supply": "🔴 동반 순매도(이탈)"
     },
     {
      "tk": "007070.KS",
@@ -645,18 +645,18 @@
        }
       ]
      },
-     "rs3": 10.8,
-     "rs6": 35.1,
+     "rs3": 20.4,
+     "rs6": 32.9,
      "gap": 2.1,
      "gaplvl": "L",
-     "from_high": -29.7,
+     "from_high": -28.4,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": 17.5,
+     "inst_net": -26.2,
+     "foreign_pct": 14.1328125,
+     "supply": "🟢 외국인 매집"
     },
     {
      "tk": "282330.KS",
@@ -678,18 +678,18 @@
        }
       ]
      },
-     "rs3": 18.9,
-     "rs6": 60.5,
+     "rs3": 32.4,
+     "rs6": 59.6,
      "gap": 2.8,
      "gaplvl": "L",
-     "from_high": -11.6,
+     "from_high": -9.3,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": -181.1,
+     "inst_net": 189.3,
+     "foreign_pct": 38.53125,
+     "supply": "🟡 기관 매집(외국인 매도)"
     },
     {
      "tk": "057050.KS",
@@ -754,18 +754,18 @@
        }
       ]
      },
-     "rs3": 11.8,
-     "rs6": 19.7,
+     "rs3": 20.3,
+     "rs6": 31.7,
      "gap": 4.8,
      "gaplvl": "M",
-     "from_high": -54.1,
+     "from_high": -51.5,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": -570.6,
+     "inst_net": 4.5,
+     "foreign_pct": 28.484375,
+     "supply": "🟡 기관 매집(외국인 매도)"
     },
     {
      "tk": "035420.KS",
@@ -787,18 +787,18 @@
        }
       ]
      },
-     "rs3": 0.3,
-     "rs6": 9.5,
+     "rs3": 9.3,
+     "rs6": 20.3,
      "gap": 5.5,
      "gaplvl": "M",
-     "from_high": -46.9,
+     "from_high": -44.2,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": 205.6,
+     "inst_net": -1664.1,
+     "foreign_pct": 34.8125,
+     "supply": "🟢 외국인 매집"
     }
    ],
    "med": 22.4,
@@ -830,18 +830,18 @@
        }
       ]
      },
-     "rs3": -3.9,
-     "rs6": -8.2,
+     "rs3": -7.6,
+     "rs6": -13.4,
      "gap": 13.8,
      "gaplvl": "H",
-     "from_high": -57.2,
+     "from_high": -58.9,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": -42638.8,
+     "inst_net": -39764.3,
+     "foreign_pct": 49.03125,
+     "supply": "🔴 동반 순매도(이탈)"
     },
     {
      "tk": "005930.KS",
@@ -863,18 +863,18 @@
        }
       ]
      },
-     "rs3": -3.7,
-     "rs6": -4.7,
+     "rs3": -6.6,
+     "rs6": -4.3,
      "gap": 10.7,
      "gaplvl": "H",
-     "from_high": -50.0,
+     "from_high": -48.4,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": -45221.8,
+     "inst_net": 29186.0,
+     "foreign_pct": 45.5625,
+     "supply": "🟡 기관 매집(외국인 매도)"
     },
     {
      "tk": "000990.KS",
@@ -896,18 +896,18 @@
        }
       ]
      },
-     "rs3": -12.4,
-     "rs6": -3.8,
+     "rs3": -14.4,
+     "rs6": -9.3,
      "gap": 12.0,
      "gaplvl": "H",
-     "from_high": -64.4,
+     "from_high": -65.5,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": 573.5,
+     "inst_net": -347.3,
+     "foreign_pct": 25.875,
+     "supply": "🟢 외국인 매집"
     }
    ],
    "med": 22.3,
@@ -939,18 +939,18 @@
        }
       ]
      },
-     "rs3": -9.6,
-     "rs6": 7.2,
+     "rs3": 4.4,
+     "rs6": 16.6,
      "gap": 6.2,
      "gaplvl": "M",
-     "from_high": -52.3,
+     "from_high": -48.9,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": -1540.6,
+     "inst_net": 1533.7,
+     "foreign_pct": 25.484375,
+     "supply": "🟡 기관 매집(외국인 매도)"
     },
     {
      "tk": "096770.KS",
@@ -972,18 +972,18 @@
        }
       ]
      },
-     "rs3": -9.5,
-     "rs6": 34.2,
+     "rs3": -10.2,
+     "rs6": 34.6,
      "gap": 5.4,
      "gaplvl": "M",
-     "from_high": -43.6,
+     "from_high": -43.4,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": 16.3,
+     "inst_net": -1497.9,
+     "foreign_pct": 16.65625,
+     "supply": "🟢 외국인 매집"
     },
     {
      "tk": "010950.KS",
@@ -1005,18 +1005,18 @@
        }
       ]
      },
-     "rs3": -14.3,
-     "rs6": 34.5,
+     "rs3": -10.9,
+     "rs6": 30.1,
      "gap": 4.3,
      "gaplvl": "M",
-     "from_high": -45.4,
+     "from_high": -44.1,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": 253.0,
+     "inst_net": -243.5,
+     "foreign_pct": 81.0,
+     "supply": "🟢 외국인 매집"
     }
    ],
    "med": 18.0,
@@ -1048,18 +1048,18 @@
        }
       ]
      },
-     "rs3": -3.7,
-     "rs6": 9.5,
+     "rs3": -1.6,
+     "rs6": 2.5,
      "gap": 8.1,
      "gaplvl": "H",
-     "from_high": -54.2,
+     "from_high": -55.8,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": 1277.9,
+     "inst_net": -344.1,
+     "foreign_pct": 17.078125,
+     "supply": "🟢 외국인 매집"
     },
     {
      "tk": "068270.KS",
@@ -1081,18 +1081,18 @@
        }
       ]
      },
-     "rs3": 41.8,
-     "rs6": 67.1,
+     "rs3": 47.4,
+     "rs6": 63.6,
      "gap": 4.7,
      "gaplvl": "M",
-     "from_high": -10.6,
+     "from_high": -10.4,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": 3578.2,
+     "inst_net": -271.5,
+     "foreign_pct": 26.375,
+     "supply": "🟢 외국인 매집"
     },
     {
      "tk": "326030.KS",
@@ -1114,18 +1114,18 @@
        }
       ]
      },
-     "rs3": 32.7,
-     "rs6": 41.9,
+     "rs3": 40.2,
+     "rs6": 39.2,
      "gap": 4.5,
      "gaplvl": "M",
-     "from_high": -33.6,
+     "from_high": -32.9,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": -786.4,
+     "inst_net": 962.8,
+     "foreign_pct": 10.046875,
+     "supply": "🟡 기관 매집(외국인 매도)"
     },
     {
      "tk": "207940.KS",
@@ -1147,18 +1147,18 @@
        }
       ]
      },
-     "rs3": 23.1,
-     "rs6": 41.6,
+     "rs3": 33.0,
+     "rs6": 43.8,
      "gap": 3.9,
      "gaplvl": "L",
-     "from_high": -29.9,
+     "from_high": -27.4,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": 35.2,
+     "inst_net": 454.8,
+     "foreign_pct": 12.453125,
+     "supply": "🟢 쌍끌이 매집(외국인+기관)"
     },
     {
      "tk": "214450.KQ",
@@ -1180,18 +1180,18 @@
        }
       ]
      },
-     "rs3": -5.7,
-     "rs6": 22.5,
+     "rs3": -3.0,
+     "rs6": 14.0,
      "gap": 6.7,
      "gaplvl": "M",
-     "from_high": -56.9,
+     "from_high": -58.2,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": 498.3,
+     "inst_net": -392.7,
+     "foreign_pct": 17.59375,
+     "supply": "🟢 외국인 매집"
     },
     {
      "tk": "145020.KQ",
@@ -1213,18 +1213,18 @@
        }
       ]
      },
-     "rs3": 11.5,
-     "rs6": 25.6,
+     "rs3": 32.7,
+     "rs6": 16.3,
      "gap": 3.5,
      "gaplvl": "L",
-     "from_high": -32.0,
+     "from_high": -33.9,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": -85.1,
+     "inst_net": 194.3,
+     "foreign_pct": 59.21875,
+     "supply": "🟡 기관 매집(외국인 매도)"
     },
     {
      "tk": "085660.KQ",
@@ -1246,18 +1246,18 @@
        }
       ]
      },
-     "rs3": 26.7,
-     "rs6": 11.1,
+     "rs3": 32.9,
+     "rs6": 14.3,
      "gap": 7.1,
      "gaplvl": "M",
-     "from_high": -66.7,
+     "from_high": -64.9,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": -48.4,
+     "inst_net": -24.9,
+     "foreign_pct": 6.4296875,
+     "supply": "🔴 동반 순매도(이탈)"
     },
     {
      "tk": "028300.KQ",
@@ -1279,18 +1279,18 @@
        }
       ]
      },
-     "rs3": 10.8,
-     "rs6": 0.4,
-     "gap": 30.0,
+     "rs3": 20.4,
+     "rs6": -3.0,
+     "gap": 22.1,
      "gaplvl": "H",
-     "from_high": -59.5,
+     "from_high": -58.6,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": -119.2,
+     "inst_net": 74.4,
+     "foreign_pct": 12.796875,
+     "supply": "🟡 기관 매집(외국인 매도)"
     },
     {
      "tk": "302440.KS",
@@ -1312,18 +1312,18 @@
        }
       ]
      },
-     "rs3": 26.4,
-     "rs6": 39.1,
+     "rs3": 31.3,
+     "rs6": 42.5,
      "gap": 4.1,
      "gaplvl": "M",
      "from_high": -28.7,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": -54.7,
+     "inst_net": 87.8,
+     "foreign_pct": 6.30859375,
+     "supply": "🟡 기관 매집(외국인 매도)"
     },
     {
      "tk": "141080.KQ",
@@ -1345,18 +1345,18 @@
        }
       ]
      },
-     "rs3": 5.4,
-     "rs6": -4.7,
+     "rs3": 6.9,
+     "rs6": -17.4,
      "gap": 6.7,
      "gaplvl": "M",
-     "from_high": -68.5,
+     "from_high": -70.1,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": -538.4,
+     "inst_net": 256.1,
+     "foreign_pct": 11.65625,
+     "supply": "🟡 기관 매집(외국인 매도)"
     }
    ],
    "med": 11.8,
@@ -1388,18 +1388,18 @@
        }
       ]
      },
-     "rs3": 21.0,
-     "rs6": 41.0,
+     "rs3": 27.5,
+     "rs6": 42.9,
      "gap": 4.8,
      "gaplvl": "M",
-     "from_high": -35.4,
+     "from_high": -35.6,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": 76.4,
+     "inst_net": -155.1,
+     "foreign_pct": 20.984375,
+     "supply": "🟢 외국인 매집"
     },
     {
      "tk": "271980.KS",
@@ -1421,18 +1421,18 @@
        }
       ]
      },
-     "rs3": 14.4,
-     "rs6": 29.3,
+     "rs3": 18.5,
+     "rs6": 34.2,
      "gap": 2.8,
      "gaplvl": "L",
-     "from_high": -48.2,
+     "from_high": -48.1,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": 0.1,
+     "inst_net": 0.4,
+     "foreign_pct": 1.3603515625,
+     "supply": "🟢 쌍끌이 매집(외국인+기관)"
     },
     {
      "tk": "069620.KS",
@@ -1454,18 +1454,18 @@
        }
       ]
      },
-     "rs3": 9.4,
-     "rs6": 23.3,
+     "rs3": 20.9,
+     "rs6": 27.2,
      "gap": 5.7,
      "gaplvl": "M",
-     "from_high": -51.3,
+     "from_high": -49.1,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": -113.2,
+     "inst_net": 71.6,
+     "foreign_pct": 13.7890625,
+     "supply": "🟡 기관 매집(외국인 매도)"
     },
     {
      "tk": "128940.KS",
@@ -1487,18 +1487,18 @@
        }
       ]
      },
-     "rs3": 14.0,
-     "rs6": 53.6,
+     "rs3": 13.2,
+     "rs6": 50.8,
      "gap": 5.7,
      "gaplvl": "M",
-     "from_high": -26.1,
+     "from_high": -28.9,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": -121.3,
+     "inst_net": 253.8,
+     "foreign_pct": 10.8984375,
+     "supply": "🟡 기관 매집(외국인 매도)"
     },
     {
      "tk": "001060.KS",
@@ -1520,18 +1520,18 @@
        }
       ]
      },
-     "rs3": 13.4,
-     "rs6": 36.3,
-     "gap": 5.1,
+     "rs3": 23.1,
+     "rs6": 39.3,
+     "gap": 6.3,
      "gaplvl": "M",
-     "from_high": -35.1,
+     "from_high": -33.2,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": -11.8,
+     "inst_net": -2.4,
+     "foreign_pct": 7.44140625,
+     "supply": "🔴 동반 순매도(이탈)"
     },
     {
      "tk": "185750.KS",
@@ -1553,18 +1553,18 @@
        }
       ]
      },
-     "rs3": 23.4,
-     "rs6": 36.3,
+     "rs3": 26.5,
+     "rs6": 35.9,
      "gap": 4.0,
      "gaplvl": "M",
-     "from_high": -33.8,
+     "from_high": -34.5,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": -16.3,
+     "inst_net": 53.8,
+     "foreign_pct": 15.4921875,
+     "supply": "🟡 기관 매집(외국인 매도)"
     },
     {
      "tk": "170900.KS",
@@ -1586,18 +1586,18 @@
        }
       ]
      },
-     "rs3": 23.7,
-     "rs6": 44.7,
+     "rs3": 33.9,
+     "rs6": 48.5,
      "gap": 3.6,
      "gaplvl": "L",
-     "from_high": -34.6,
+     "from_high": -32.7,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": 7.7,
+     "inst_net": -6.2,
+     "foreign_pct": 20.203125,
+     "supply": "🟢 외국인 매집"
     },
     {
      "tk": "087010.KQ",
@@ -1619,18 +1619,18 @@
        }
       ]
      },
-     "rs3": -16.3,
-     "rs6": -14.3,
+     "rs3": -0.3,
+     "rs6": -10.9,
      "gap": 24.7,
      "gaplvl": "H",
-     "from_high": -74.7,
+     "from_high": -69.8,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": 169.6,
+     "inst_net": -19.5,
+     "foreign_pct": 6.3984375,
+     "supply": "🟢 외국인 매집"
     }
    ],
    "med": 11.0,
@@ -1662,18 +1662,18 @@
        }
       ]
      },
-     "rs3": 5.6,
-     "rs6": 52.5,
+     "rs3": 22.7,
+     "rs6": 71.7,
      "gap": 6.8,
      "gaplvl": "M",
-     "from_high": -31.1,
+     "from_high": -23.9,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": 390.3,
+     "inst_net": 90.2,
+     "foreign_pct": 22.9375,
+     "supply": "🟢 쌍끌이 매집(외국인+기관)"
     },
     {
      "tk": "294870.KS",
@@ -1695,18 +1695,18 @@
        }
       ]
      },
-     "rs3": 32.4,
-     "rs6": 70.8,
+     "rs3": 43.1,
+     "rs6": 84.2,
      "gap": 2.7,
      "gaplvl": "L",
-     "from_high": -1.7,
+     "from_high": 0.0,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": 89.7,
+     "inst_net": 76.9,
+     "foreign_pct": 18.1875,
+     "supply": "🟢 쌍끌이 매집(외국인+기관)"
     },
     {
      "tk": "375500.KS",
@@ -1728,18 +1728,18 @@
        }
       ]
      },
-     "rs3": -18.4,
-     "rs6": 5.9,
+     "rs3": -8.8,
+     "rs6": 23.5,
      "gap": 9.3,
      "gaplvl": "H",
-     "from_high": -53.2,
+     "from_high": -50.0,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": 210.3,
+     "inst_net": -90.4,
+     "foreign_pct": 24.453125,
+     "supply": "🟢 외국인 매집"
     },
     {
      "tk": "028260.KS",
@@ -1761,18 +1761,18 @@
        }
       ]
      },
-     "rs3": 7.6,
-     "rs6": 6.2,
+     "rs3": 15.4,
+     "rs6": 7.5,
      "gap": 9.8,
      "gaplvl": "H",
-     "from_high": -44.8,
+     "from_high": -40.0,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": -2648.5,
+     "inst_net": 3080.8,
+     "foreign_pct": 29.78125,
+     "supply": "🟡 기관 매집(외국인 매도)"
     },
     {
      "tk": "028050.KS",
@@ -1794,18 +1794,18 @@
        }
       ]
      },
-     "rs3": 65.0,
-     "rs6": 89.8,
+     "rs3": 72.0,
+     "rs6": 102.6,
      "gap": 7.3,
      "gaplvl": "M",
-     "from_high": 0.0,
+     "from_high": -1.5,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": 202.6,
+     "inst_net": -2205.6,
+     "foreign_pct": 40.625,
+     "supply": "🟢 외국인 매집"
     },
     {
      "tk": "000720.KS",
@@ -1827,18 +1827,18 @@
        }
       ]
      },
-     "rs3": -10.9,
-     "rs6": 6.0,
+     "rs3": 2.6,
+     "rs6": 19.7,
      "gap": 9.4,
      "gaplvl": "H",
-     "from_high": -57.1,
+     "from_high": -52.0,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": 116.9,
+     "inst_net": 498.3,
+     "foreign_pct": 26.53125,
+     "supply": "🟢 쌍끌이 매집(외국인+기관)"
     },
     {
      "tk": "047040.KS",
@@ -1860,18 +1860,18 @@
        }
       ]
      },
-     "rs3": -14.2,
-     "rs6": -5.3,
+     "rs3": -3.9,
+     "rs6": 1.9,
      "gap": 8.5,
      "gaplvl": "H",
-     "from_high": -69.5,
+     "from_high": -68.0,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": 401.5,
+     "inst_net": 36.1,
+     "foreign_pct": 10.6015625,
+     "supply": "🟢 쌍끌이 매집(외국인+기관)"
     }
    ],
    "med": 10.7,
@@ -1903,18 +1903,18 @@
        }
       ]
      },
-     "rs3": -20.4,
-     "rs6": -10.6,
+     "rs3": -9.9,
+     "rs6": -7.0,
      "gap": 8.8,
      "gaplvl": "H",
-     "from_high": -61.8,
+     "from_high": -57.8,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": 812.6,
+     "inst_net": 608.3,
+     "foreign_pct": 28.5625,
+     "supply": "🟢 쌍끌이 매집(외국인+기관)"
     },
     {
      "tk": "047810.KS",
@@ -1936,18 +1936,18 @@
        }
       ]
      },
-     "rs3": -1.6,
-     "rs6": 8.7,
+     "rs3": 12.8,
+     "rs6": 16.5,
      "gap": 6.1,
      "gaplvl": "M",
-     "from_high": -52.1,
+     "from_high": -46.2,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": -284.6,
+     "inst_net": 517.8,
+     "foreign_pct": 23.296875,
+     "supply": "🟡 기관 매집(외국인 매도)"
     },
     {
      "tk": "012450.KS",
@@ -1969,18 +1969,18 @@
        }
       ]
      },
-     "rs3": -18.3,
-     "rs6": -2.0,
+     "rs3": 0.1,
+     "rs6": 8.2,
      "gap": 9.1,
      "gaplvl": "H",
-     "from_high": -59.2,
+     "from_high": -52.0,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": 281.9,
+     "inst_net": 27.0,
+     "foreign_pct": 45.09375,
+     "supply": "🟢 쌍끌이 매집(외국인+기관)"
     }
    ],
    "med": 10.1,
@@ -2012,18 +2012,18 @@
        }
       ]
      },
-     "rs3": 35.1,
-     "rs6": 23.7,
+     "rs3": 47.5,
+     "rs6": 38.8,
      "gap": 7.4,
      "gaplvl": "M",
-     "from_high": -36.5,
+     "from_high": -32.8,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": 99.4,
+     "inst_net": 326.9,
+     "foreign_pct": 5.26171875,
+     "supply": "🟢 쌍끌이 매집(외국인+기관)"
     },
     {
      "tk": "064350.KS",
@@ -2045,18 +2045,18 @@
        }
       ]
      },
-     "rs3": -20.2,
-     "rs6": -22.7,
+     "rs3": -9.1,
+     "rs6": -21.9,
      "gap": 8.4,
      "gaplvl": "H",
-     "from_high": -74.9,
+     "from_high": -72.9,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": -517.9,
+     "inst_net": 396.6,
+     "foreign_pct": 38.46875,
+     "supply": "🟡 기관 매집(외국인 매도)"
     },
     {
      "tk": "204320.KS",
@@ -2078,18 +2078,18 @@
        }
       ]
      },
-     "rs3": 9.0,
-     "rs6": 4.6,
+     "rs3": 29.4,
+     "rs6": 31.6,
      "gap": 5.5,
      "gaplvl": "M",
-     "from_high": -46.9,
+     "from_high": -39.9,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": -246.0,
+     "inst_net": 460.6,
+     "foreign_pct": 18.296875,
+     "supply": "🟡 기관 매집(외국인 매도)"
     },
     {
      "tk": "086280.KS",
@@ -2111,18 +2111,18 @@
        }
       ]
      },
-     "rs3": 32.5,
-     "rs6": 50.3,
+     "rs3": 47.2,
+     "rs6": 65.1,
      "gap": 6.7,
      "gaplvl": "M",
-     "from_high": -21.7,
+     "from_high": -17.3,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": 788.5,
+     "inst_net": 344.8,
+     "foreign_pct": 47.375,
+     "supply": "🟢 쌍끌이 매집(외국인+기관)"
     },
     {
      "tk": "012330.KS",
@@ -2144,18 +2144,18 @@
        }
       ]
      },
-     "rs3": 32.6,
-     "rs6": 13.8,
+     "rs3": 53.2,
+     "rs6": 31.5,
      "gap": 7.4,
      "gaplvl": "M",
-     "from_high": -46.2,
+     "from_high": -39.9,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": -3407.0,
+     "inst_net": 5059.4,
+     "foreign_pct": 36.28125,
+     "supply": "🟡 기관 매집(외국인 매도)"
     },
     {
      "tk": "073240.KS",
@@ -2177,18 +2177,18 @@
        }
       ]
      },
-     "rs3": -3.7,
-     "rs6": 50.7,
+     "rs3": 7.4,
+     "rs6": 58.6,
      "gap": 5.6,
      "gaplvl": "M",
-     "from_high": -38.1,
+     "from_high": -35.9,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": -38.9,
+     "inst_net": 28.3,
+     "foreign_pct": 12.25,
+     "supply": "🟡 기관 매집(외국인 매도)"
     },
     {
      "tk": "011210.KS",
@@ -2210,18 +2210,18 @@
        }
       ]
      },
-     "rs3": 17.9,
-     "rs6": 12.5,
+     "rs3": 32.7,
+     "rs6": 25.5,
      "gap": 6.3,
      "gaplvl": "M",
-     "from_high": -48.6,
+     "from_high": -44.8,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": -25.5,
+     "inst_net": 85.8,
+     "foreign_pct": 18.546875,
+     "supply": "🟡 기관 매집(외국인 매도)"
     },
     {
      "tk": "161390.KS",
@@ -2243,18 +2243,18 @@
        }
       ]
      },
-     "rs3": 33.2,
-     "rs6": 44.2,
+     "rs3": 42.0,
+     "rs6": 50.8,
      "gap": 4.5,
      "gaplvl": "M",
-     "from_high": -15.4,
+     "from_high": -13.6,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": -771.5,
+     "inst_net": 882.8,
+     "foreign_pct": 38.4375,
+     "supply": "🟡 기관 매집(외국인 매도)"
     }
    ],
    "med": 8.3,
@@ -2286,18 +2286,18 @@
        }
       ]
      },
-     "rs3": 39.7,
-     "rs6": 62.9,
+     "rs3": 38.9,
+     "rs6": 71.3,
      "gap": 11.5,
      "gaplvl": "H",
-     "from_high": -46.0,
+     "from_high": -46.2,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": 171.5,
+     "inst_net": 26.4,
+     "foreign_pct": 12.2421875,
+     "supply": "🟢 쌍끌이 매집(외국인+기관)"
     },
     {
      "tk": "253450.KQ",
@@ -2319,18 +2319,18 @@
        }
       ]
      },
-     "rs3": 59.6,
-     "rs6": 63.0,
+     "rs3": 72.9,
+     "rs6": 80.3,
      "gap": 29.7,
      "gaplvl": "H",
-     "from_high": -43.4,
+     "from_high": -41.0,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": -42.0,
+     "inst_net": 224.0,
+     "foreign_pct": 8.3515625,
+     "supply": "🟡 기관 매집(외국인 매도)"
     },
     {
      "tk": "036420.KQ",
@@ -2360,10 +2360,10 @@
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": -1.5,
+     "inst_net": 0.0,
+     "foreign_pct": 0.68994140625,
+     "supply": "⚪ 중립"
     }
    ],
    "med": 8.0,
@@ -2395,18 +2395,18 @@
        }
       ]
      },
-     "rs3": 65.1,
-     "rs6": 66.5,
+     "rs3": 74.1,
+     "rs6": 74.7,
      "gap": 20.2,
      "gaplvl": "H",
-     "from_high": -11.8,
+     "from_high": -9.8,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": 20.6,
+     "inst_net": 133.8,
+     "foreign_pct": 4.19921875,
+     "supply": "🟢 쌍끌이 매집(외국인+기관)"
     },
     {
      "tk": "000120.KS",
@@ -2428,18 +2428,18 @@
        }
       ]
      },
-     "rs3": 22.9,
-     "rs6": 31.4,
+     "rs3": 36.5,
+     "rs6": 42.4,
      "gap": 4.3,
      "gaplvl": "M",
-     "from_high": -51.5,
+     "from_high": -47.6,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": 62.1,
+     "inst_net": -17.9,
+     "foreign_pct": 16.359375,
+     "supply": "🟢 외국인 매집"
     }
    ],
    "med": 3.0,
@@ -2471,18 +2471,18 @@
        }
       ]
      },
-     "rs3": 20.2,
-     "rs6": 74.2,
+     "rs3": 22.5,
+     "rs6": 78.4,
      "gap": 3.9,
      "gaplvl": "L",
-     "from_high": -16.3,
+     "from_high": -17.6,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": 81.5,
+     "inst_net": 373.8,
+     "foreign_pct": 26.203125,
+     "supply": "🟢 쌍끌이 매집(외국인+기관)"
     },
     {
      "tk": "161890.KS",
@@ -2504,18 +2504,18 @@
        }
       ]
      },
-     "rs3": 16.8,
-     "rs6": 100.2,
+     "rs3": 16.1,
+     "rs6": 90.8,
      "gap": 6.6,
      "gaplvl": "M",
-     "from_high": -15.9,
+     "from_high": -19.9,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": -29.9,
+     "inst_net": 141.6,
+     "foreign_pct": 41.53125,
+     "supply": "🟡 기관 매집(외국인 매도)"
     },
     {
      "tk": "192820.KS",
@@ -2537,18 +2537,18 @@
        }
       ]
      },
-     "rs3": 52.4,
-     "rs6": 155.4,
+     "rs3": 54.4,
+     "rs6": 167.6,
      "gap": 8.5,
      "gaplvl": "H",
-     "from_high": -2.0,
+     "from_high": -3.1,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": 119.6,
+     "inst_net": -246.0,
+     "foreign_pct": 32.90625,
+     "supply": "🟢 외국인 매집"
     },
     {
      "tk": "237880.KQ",
@@ -2570,18 +2570,18 @@
        }
       ]
      },
-     "rs3": 12.2,
-     "rs6": 49.5,
+     "rs3": 19.8,
+     "rs6": 56.8,
      "gap": 4.6,
      "gaplvl": "M",
-     "from_high": -24.5,
+     "from_high": -23.1,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": 4.6,
+     "inst_net": 4.5,
+     "foreign_pct": 3.439453125,
+     "supply": "🟢 쌍끌이 매집(외국인+기관)"
     },
     {
      "tk": "051900.KS",
@@ -2603,18 +2603,18 @@
        }
       ]
      },
-     "rs3": 4.9,
-     "rs6": 46.4,
+     "rs3": 9.1,
+     "rs6": 46.9,
      "gap": 4.6,
      "gaplvl": "M",
-     "from_high": -28.1,
+     "from_high": -28.4,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": 292.9,
+     "inst_net": -214.5,
+     "foreign_pct": 32.34375,
+     "supply": "🟢 외국인 매집"
     }
    ],
    "med": 0.9,
@@ -2626,105 +2626,6 @@
    "desc": "BANK",
    "gics": "금융",
    "members": [
-    {
-     "tk": "105560.KS",
-     "nm": "KB금융",
-     "spread": null,
-     "q_spread": null,
-     "accel": null,
-     "op": null,
-     "rev": 5.6,
-     "q_op": null,
-     "q_note": "정상",
-     "d_until": null,
-     "ir": {
-      "date": "2026-12",
-      "docs": [
-       {
-        "label": "DART 사업·분기보고서",
-        "url": "https://dart.fss.or.kr/dsab007/main.do?option=corp&textCrpNm=105560"
-       }
-      ]
-     },
-     "rs3": 1.8,
-     "rs6": 30.8,
-     "gap": 4.9,
-     "gaplvl": "M",
-     "from_high": -25.1,
-     "pe": null,
-     "fpe": null,
-     "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
-    },
-    {
-     "tk": "138930.KS",
-     "nm": "BNK금융지주",
-     "spread": null,
-     "q_spread": null,
-     "accel": null,
-     "op": null,
-     "rev": 4.3,
-     "q_op": null,
-     "q_note": "정상",
-     "d_until": null,
-     "ir": {
-      "date": "2026-12",
-      "docs": [
-       {
-        "label": "DART 사업·분기보고서",
-        "url": "https://dart.fss.or.kr/dsab007/main.do?option=corp&textCrpNm=138930"
-       }
-      ]
-     },
-     "rs3": 8.5,
-     "rs6": 20.5,
-     "gap": 3.1,
-     "gaplvl": "L",
-     "from_high": -39.6,
-     "pe": null,
-     "fpe": null,
-     "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
-    },
-    {
-     "tk": "086790.KS",
-     "nm": "하나금융지주",
-     "spread": null,
-     "q_spread": null,
-     "accel": null,
-     "op": null,
-     "rev": 7.5,
-     "q_op": null,
-     "q_note": "정상",
-     "d_until": null,
-     "ir": {
-      "date": "2026-12",
-      "docs": [
-       {
-        "label": "DART 사업·분기보고서",
-        "url": "https://dart.fss.or.kr/dsab007/main.do?option=corp&textCrpNm=086790"
-       }
-      ]
-     },
-     "rs3": 5.0,
-     "rs6": 33.8,
-     "gap": 4.8,
-     "gaplvl": "M",
-     "from_high": -21.4,
-     "pe": null,
-     "fpe": null,
-     "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
-    },
     {
      "tk": "055550.KS",
      "nm": "신한지주",
@@ -2745,18 +2646,51 @@
        }
       ]
      },
-     "rs3": -2.0,
-     "rs6": 28.5,
+     "rs3": 7.2,
+     "rs6": 32.1,
      "gap": 4.4,
      "gaplvl": "M",
-     "from_high": -27.3,
+     "from_high": -24.3,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": -2194.0,
+     "inst_net": 1764.6,
+     "foreign_pct": 61.28125,
+     "supply": "🟡 기관 매집(외국인 매도)"
+    },
+    {
+     "tk": "105560.KS",
+     "nm": "KB금융",
+     "spread": null,
+     "q_spread": null,
+     "accel": null,
+     "op": null,
+     "rev": 5.6,
+     "q_op": null,
+     "q_note": "정상",
+     "d_until": null,
+     "ir": {
+      "date": "2026-12",
+      "docs": [
+       {
+        "label": "DART 사업·분기보고서",
+        "url": "https://dart.fss.or.kr/dsab007/main.do?option=corp&textCrpNm=105560"
+       }
+      ]
+     },
+     "rs3": 11.4,
+     "rs6": 36.7,
+     "gap": 4.9,
+     "gaplvl": "M",
+     "from_high": -21.8,
+     "pe": null,
+     "fpe": null,
+     "peg": null,
+     "foreign_net": -108.0,
+     "inst_net": -832.8,
+     "foreign_pct": 78.25,
+     "supply": "🔴 동반 순매도(이탈)"
     },
     {
      "tk": "316140.KS",
@@ -2778,18 +2712,84 @@
        }
       ]
      },
-     "rs3": 4.8,
-     "rs6": 38.3,
+     "rs3": 13.9,
+     "rs6": 45.5,
      "gap": 4.2,
      "gaplvl": "M",
-     "from_high": -26.2,
+     "from_high": -23.0,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": -468.3,
+     "inst_net": -181.3,
+     "foreign_pct": 50.53125,
+     "supply": "🔴 동반 순매도(이탈)"
+    },
+    {
+     "tk": "138930.KS",
+     "nm": "BNK금융지주",
+     "spread": null,
+     "q_spread": null,
+     "accel": null,
+     "op": null,
+     "rev": 4.3,
+     "q_op": null,
+     "q_note": "정상",
+     "d_until": null,
+     "ir": {
+      "date": "2026-12",
+      "docs": [
+       {
+        "label": "DART 사업·분기보고서",
+        "url": "https://dart.fss.or.kr/dsab007/main.do?option=corp&textCrpNm=138930"
+       }
+      ]
+     },
+     "rs3": 15.6,
+     "rs6": 26.9,
+     "gap": 3.1,
+     "gaplvl": "L",
+     "from_high": -35.9,
+     "pe": null,
+     "fpe": null,
+     "peg": null,
+     "foreign_net": -656.2,
+     "inst_net": 674.5,
+     "foreign_pct": 34.3125,
+     "supply": "🟡 기관 매집(외국인 매도)"
+    },
+    {
+     "tk": "086790.KS",
+     "nm": "하나금융지주",
+     "spread": null,
+     "q_spread": null,
+     "accel": null,
+     "op": null,
+     "rev": 7.5,
+     "q_op": null,
+     "q_note": "정상",
+     "d_until": null,
+     "ir": {
+      "date": "2026-12",
+      "docs": [
+       {
+        "label": "DART 사업·분기보고서",
+        "url": "https://dart.fss.or.kr/dsab007/main.do?option=corp&textCrpNm=086790"
+       }
+      ]
+     },
+     "rs3": 14.1,
+     "rs6": 42.1,
+     "gap": 4.8,
+     "gaplvl": "M",
+     "from_high": -18.5,
+     "pe": null,
+     "fpe": null,
+     "peg": null,
+     "foreign_net": -176.1,
+     "inst_net": -346.8,
+     "foreign_pct": 68.8125,
+     "supply": "🔴 동반 순매도(이탈)"
     },
     {
      "tk": "139130.KS",
@@ -2811,18 +2811,18 @@
        }
       ]
      },
-     "rs3": 6.3,
-     "rs6": 31.7,
+     "rs3": 19.5,
+     "rs6": 43.2,
      "gap": 3.7,
      "gaplvl": "L",
-     "from_high": -28.5,
+     "from_high": -21.9,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": 90.7,
+     "inst_net": -159.1,
+     "foreign_pct": 46.5625,
+     "supply": "🟢 외국인 매집"
     },
     {
      "tk": "175330.KS",
@@ -2844,18 +2844,18 @@
        }
       ]
      },
-     "rs3": -2.0,
-     "rs6": 33.5,
+     "rs3": 9.2,
+     "rs6": 44.9,
      "gap": 4.1,
      "gaplvl": "M",
-     "from_high": -35.5,
+     "from_high": -31.8,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": 878.6,
+     "inst_net": -986.9,
+     "foreign_pct": 34.21875,
+     "supply": "🟢 외국인 매집"
     }
    ],
    "med": 0.0,
@@ -2887,18 +2887,18 @@
        }
       ]
      },
-     "rs3": 14.3,
-     "rs6": 10.1,
+     "rs3": 17.6,
+     "rs6": 16.8,
      "gap": 6.7,
      "gaplvl": "M",
-     "from_high": -48.4,
+     "from_high": -45.4,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": -1893.7,
+     "inst_net": 1680.4,
+     "foreign_pct": 22.78125,
+     "supply": "🟡 기관 매집(외국인 매도)"
     },
     {
      "tk": "005940.KS",
@@ -2920,51 +2920,18 @@
        }
       ]
      },
-     "rs3": 17.4,
-     "rs6": 20.3,
+     "rs3": 25.6,
+     "rs6": 29.1,
      "gap": 5.5,
      "gaplvl": "M",
-     "from_high": -38.6,
+     "from_high": -33.9,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
-    },
-    {
-     "tk": "039490.KS",
-     "nm": "키움증권",
-     "spread": null,
-     "q_spread": null,
-     "accel": null,
-     "op": null,
-     "rev": 26.1,
-     "q_op": null,
-     "q_note": "정상",
-     "d_until": null,
-     "ir": {
-      "date": "2026-12",
-      "docs": [
-       {
-        "label": "DART 사업·분기보고서",
-        "url": "https://dart.fss.or.kr/dsab007/main.do?option=corp&textCrpNm=039490"
-       }
-      ]
-     },
-     "rs3": 14.4,
-     "rs6": 12.8,
-     "gap": 5.4,
-     "gaplvl": "M",
-     "from_high": -52.3,
-     "pe": null,
-     "fpe": null,
-     "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": -619.2,
+     "inst_net": 749.9,
+     "foreign_pct": 11.9375,
+     "supply": "🟡 기관 매집(외국인 매도)"
     },
     {
      "tk": "006800.KS",
@@ -2986,27 +2953,27 @@
        }
       ]
      },
-     "rs3": -0.2,
-     "rs6": -7.5,
+     "rs3": 9.6,
+     "rs6": 3.9,
      "gap": 8.5,
      "gaplvl": "H",
-     "from_high": -71.4,
+     "from_high": -68.6,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": -1596.1,
+     "inst_net": 1691.7,
+     "foreign_pct": 10.359375,
+     "supply": "🟡 기관 매집(외국인 매도)"
     },
     {
-     "tk": "003540.KS",
-     "nm": "대신증권",
+     "tk": "039490.KS",
+     "nm": "키움증권",
      "spread": null,
      "q_spread": null,
      "accel": null,
      "op": null,
-     "rev": 25.2,
+     "rev": 26.1,
      "q_op": null,
      "q_note": "정상",
      "d_until": null,
@@ -3015,22 +2982,22 @@
       "docs": [
        {
         "label": "DART 사업·분기보고서",
-        "url": "https://dart.fss.or.kr/dsab007/main.do?option=corp&textCrpNm=003540"
+        "url": "https://dart.fss.or.kr/dsab007/main.do?option=corp&textCrpNm=039490"
        }
       ]
      },
-     "rs3": 8.6,
-     "rs6": 20.2,
-     "gap": 5.2,
+     "rs3": 23.4,
+     "rs6": 21.7,
+     "gap": 5.4,
      "gaplvl": "M",
-     "from_high": -53.2,
+     "from_high": -48.7,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": -2833.4,
+     "inst_net": 2547.6,
+     "foreign_pct": 24.453125,
+     "supply": "🟡 기관 매집(외국인 매도)"
     },
     {
      "tk": "138040.KS",
@@ -3052,18 +3019,51 @@
        }
       ]
      },
-     "rs3": 24.6,
-     "rs6": 58.0,
+     "rs3": 34.2,
+     "rs6": 69.8,
      "gap": 2.1,
      "gaplvl": "L",
-     "from_high": -13.5,
+     "from_high": -8.7,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": 503.4,
+     "inst_net": 89.3,
+     "foreign_pct": 14.6171875,
+     "supply": "🟢 쌍끌이 매집(외국인+기관)"
+    },
+    {
+     "tk": "003540.KS",
+     "nm": "대신증권",
+     "spread": null,
+     "q_spread": null,
+     "accel": null,
+     "op": null,
+     "rev": 25.2,
+     "q_op": null,
+     "q_note": "정상",
+     "d_until": null,
+     "ir": {
+      "date": "2026-12",
+      "docs": [
+       {
+        "label": "DART 사업·분기보고서",
+        "url": "https://dart.fss.or.kr/dsab007/main.do?option=corp&textCrpNm=003540"
+       }
+      ]
+     },
+     "rs3": 17.9,
+     "rs6": 27.2,
+     "gap": 5.2,
+     "gaplvl": "M",
+     "from_high": -50.7,
+     "pe": null,
+     "fpe": null,
+     "peg": null,
+     "foreign_net": -125.3,
+     "inst_net": 95.9,
+     "foreign_pct": 8.9296875,
+     "supply": "🟡 기관 매집(외국인 매도)"
     }
    ],
    "med": 0.0,
@@ -3075,39 +3075,6 @@
    "desc": "INS",
    "gics": "금융",
    "members": [
-    {
-     "tk": "005830.KS",
-     "nm": "DB손해보험",
-     "spread": null,
-     "q_spread": null,
-     "accel": null,
-     "op": null,
-     "rev": 8.3,
-     "q_op": null,
-     "q_note": "정상",
-     "d_until": null,
-     "ir": {
-      "date": "2026-12",
-      "docs": [
-       {
-        "label": "DART 사업·분기보고서",
-        "url": "https://dart.fss.or.kr/dsab007/main.do?option=corp&textCrpNm=005830"
-       }
-      ]
-     },
-     "rs3": 11.1,
-     "rs6": 56.6,
-     "gap": 2.9,
-     "gaplvl": "L",
-     "from_high": -17.8,
-     "pe": null,
-     "fpe": null,
-     "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
-    },
     {
      "tk": "000810.KS",
      "nm": "삼성화재",
@@ -3128,84 +3095,18 @@
        }
       ]
      },
-     "rs3": 10.1,
-     "rs6": 26.7,
+     "rs3": 20.2,
+     "rs6": 34.8,
      "gap": 3.5,
      "gaplvl": "L",
-     "from_high": -21.9,
+     "from_high": -18.1,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
-    },
-    {
-     "tk": "032830.KS",
-     "nm": "삼성생명",
-     "spread": null,
-     "q_spread": null,
-     "accel": null,
-     "op": null,
-     "rev": 19.2,
-     "q_op": null,
-     "q_note": "정상",
-     "d_until": null,
-     "ir": {
-      "date": "2026-12",
-      "docs": [
-       {
-        "label": "DART 사업·분기보고서",
-        "url": "https://dart.fss.or.kr/dsab007/main.do?option=corp&textCrpNm=032830"
-       }
-      ]
-     },
-     "rs3": 18.8,
-     "rs6": 1.7,
-     "gap": 7.6,
-     "gaplvl": "M",
-     "from_high": -46.8,
-     "pe": null,
-     "fpe": null,
-     "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
-    },
-    {
-     "tk": "088350.KS",
-     "nm": "한화생명",
-     "spread": null,
-     "q_spread": null,
-     "accel": null,
-     "op": null,
-     "rev": 19.5,
-     "q_op": null,
-     "q_note": "정상",
-     "d_until": null,
-     "ir": {
-      "date": "2026-12",
-      "docs": [
-       {
-        "label": "DART 사업·분기보고서",
-        "url": "https://dart.fss.or.kr/dsab007/main.do?option=corp&textCrpNm=088350"
-       }
-      ]
-     },
-     "rs3": -11.5,
-     "rs6": 16.0,
-     "gap": 4.7,
-     "gaplvl": "M",
-     "from_high": -41.7,
-     "pe": null,
-     "fpe": null,
-     "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": 949.2,
+     "inst_net": -798.9,
+     "foreign_pct": 57.34375,
+     "supply": "🟢 외국인 매집"
     },
     {
      "tk": "001450.KS",
@@ -3227,18 +3128,84 @@
        }
       ]
      },
-     "rs3": 13.1,
-     "rs6": 55.2,
+     "rs3": 22.9,
+     "rs6": 69.2,
      "gap": 4.1,
      "gaplvl": "M",
-     "from_high": -18.3,
+     "from_high": -15.6,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": 170.5,
+     "inst_net": -70.0,
+     "foreign_pct": 42.40625,
+     "supply": "🟢 외국인 매집"
+    },
+    {
+     "tk": "005830.KS",
+     "nm": "DB손해보험",
+     "spread": null,
+     "q_spread": null,
+     "accel": null,
+     "op": null,
+     "rev": 8.3,
+     "q_op": null,
+     "q_note": "정상",
+     "d_until": null,
+     "ir": {
+      "date": "2026-12",
+      "docs": [
+       {
+        "label": "DART 사업·분기보고서",
+        "url": "https://dart.fss.or.kr/dsab007/main.do?option=corp&textCrpNm=005830"
+       }
+      ]
+     },
+     "rs3": 22.7,
+     "rs6": 68.3,
+     "gap": 2.9,
+     "gaplvl": "L",
+     "from_high": -13.8,
+     "pe": null,
+     "fpe": null,
+     "peg": null,
+     "foreign_net": 909.3,
+     "inst_net": -887.4,
+     "foreign_pct": 43.8125,
+     "supply": "🟢 외국인 매집"
+    },
+    {
+     "tk": "088350.KS",
+     "nm": "한화생명",
+     "spread": null,
+     "q_spread": null,
+     "accel": null,
+     "op": null,
+     "rev": 19.5,
+     "q_op": null,
+     "q_note": "정상",
+     "d_until": null,
+     "ir": {
+      "date": "2026-12",
+      "docs": [
+       {
+        "label": "DART 사업·분기보고서",
+        "url": "https://dart.fss.or.kr/dsab007/main.do?option=corp&textCrpNm=088350"
+       }
+      ]
+     },
+     "rs3": -0.2,
+     "rs6": 27.8,
+     "gap": 4.7,
+     "gaplvl": "M",
+     "from_high": -38.6,
+     "pe": null,
+     "fpe": null,
+     "peg": null,
+     "foreign_net": 58.2,
+     "inst_net": -141.3,
+     "foreign_pct": 8.6171875,
+     "supply": "🟢 외국인 매집"
     },
     {
      "tk": "029780.KS",
@@ -3260,18 +3227,51 @@
        }
       ]
      },
-     "rs3": 20.7,
-     "rs6": 31.3,
+     "rs3": 32.6,
+     "rs6": 37.9,
      "gap": 3.0,
      "gaplvl": "L",
-     "from_high": -33.6,
+     "from_high": -30.8,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": 156.9,
+     "inst_net": -138.3,
+     "foreign_pct": 5.05859375,
+     "supply": "🟢 외국인 매집"
+    },
+    {
+     "tk": "032830.KS",
+     "nm": "삼성생명",
+     "spread": null,
+     "q_spread": null,
+     "accel": null,
+     "op": null,
+     "rev": 19.2,
+     "q_op": null,
+     "q_note": "정상",
+     "d_until": null,
+     "ir": {
+      "date": "2026-12",
+      "docs": [
+       {
+        "label": "DART 사업·분기보고서",
+        "url": "https://dart.fss.or.kr/dsab007/main.do?option=corp&textCrpNm=032830"
+       }
+      ]
+     },
+     "rs3": 22.3,
+     "rs6": 5.0,
+     "gap": 7.6,
+     "gaplvl": "M",
+     "from_high": -44.1,
+     "pe": null,
+     "fpe": null,
+     "peg": null,
+     "foreign_net": -2196.3,
+     "inst_net": 2421.8,
+     "foreign_pct": 22.21875,
+     "supply": "🟡 기관 매집(외국인 매도)"
     }
    ],
    "med": 0.0,
@@ -3303,18 +3303,18 @@
        }
       ]
      },
-     "rs3": 11.5,
-     "rs6": 33.1,
+     "rs3": 19.5,
+     "rs6": 35.2,
      "gap": 3.5,
      "gaplvl": "L",
-     "from_high": -30.5,
+     "from_high": -27.7,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": -830.2,
+     "inst_net": 510.1,
+     "foreign_pct": 48.0,
+     "supply": "🟡 기관 매집(외국인 매도)"
     },
     {
      "tk": "032640.KS",
@@ -3336,18 +3336,18 @@
        }
       ]
      },
-     "rs3": 26.7,
-     "rs6": 47.1,
+     "rs3": 30.8,
+     "rs6": 50.3,
      "gap": 2.7,
      "gaplvl": "L",
-     "from_high": -13.2,
+     "from_high": -12.9,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": 217.9,
+     "inst_net": -220.9,
+     "foreign_pct": 39.6875,
+     "supply": "🟢 외국인 매집"
     },
     {
      "tk": "017670.KS",
@@ -3369,18 +3369,18 @@
        }
       ]
      },
-     "rs3": 8.3,
-     "rs6": 22.5,
+     "rs3": 16.3,
+     "rs6": 26.1,
      "gap": 8.1,
      "gaplvl": "H",
-     "from_high": -40.8,
+     "from_high": -38.0,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": -343.8,
+     "inst_net": 463.6,
+     "foreign_pct": 34.875,
+     "supply": "🟡 기관 매집(외국인 매도)"
     }
    ],
    "med": -2.3,
@@ -3412,18 +3412,18 @@
        }
       ]
      },
-     "rs3": 29.3,
-     "rs6": 53.8,
+     "rs3": 28.4,
+     "rs6": 60.8,
      "gap": 8.0,
      "gaplvl": "M",
-     "from_high": -18.6,
+     "from_high": -19.7,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": 0.8,
+     "inst_net": 80.1,
+     "foreign_pct": 13.671875,
+     "supply": "🟢 쌍끌이 매집(외국인+기관)"
     },
     {
      "tk": "034220.KS",
@@ -3445,18 +3445,18 @@
        }
       ]
      },
-     "rs3": 8.7,
-     "rs6": -2.5,
+     "rs3": 10.6,
+     "rs6": -1.6,
      "gap": 5.3,
      "gaplvl": "M",
-     "from_high": -57.7,
+     "from_high": -57.9,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": -82.7,
+     "inst_net": 86.7,
+     "foreign_pct": 24.140625,
+     "supply": "🟡 기관 매집(외국인 매도)"
     },
     {
      "tk": "213420.KQ",
@@ -3478,18 +3478,18 @@
        }
       ]
      },
-     "rs3": -12.0,
-     "rs6": -3.5,
+     "rs3": -8.3,
+     "rs6": -4.5,
      "gap": 7.1,
      "gaplvl": "M",
-     "from_high": -66.1,
+     "from_high": -66.8,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": 8.0,
+     "inst_net": -46.6,
+     "foreign_pct": 12.796875,
+     "supply": "🟢 외국인 매집"
     },
     {
      "tk": "108320.KQ",
@@ -3519,10 +3519,10 @@
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": -15.3,
+     "inst_net": 8.7,
+     "foreign_pct": 26.953125,
+     "supply": "🟡 기관 매집(외국인 매도)"
     }
    ],
    "med": -4.8,
@@ -3554,18 +3554,18 @@
        }
       ]
      },
-     "rs3": -11.4,
-     "rs6": -8.4,
+     "rs3": -19.7,
+     "rs6": -12.7,
      "gap": 12.0,
      "gaplvl": "H",
-     "from_high": -58.8,
+     "from_high": -61.8,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": 261.8,
+     "inst_net": -245.5,
+     "foreign_pct": 15.7109375,
+     "supply": "🟢 외국인 매집"
     },
     {
      "tk": "058470.KQ",
@@ -3587,18 +3587,18 @@
        }
       ]
      },
-     "rs3": 6.9,
-     "rs6": 4.6,
+     "rs3": -1.4,
+     "rs6": 2.4,
      "gap": 7.5,
      "gaplvl": "M",
-     "from_high": -56.9,
+     "from_high": -58.7,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": -181.6,
+     "inst_net": 333.6,
+     "foreign_pct": 25.390625,
+     "supply": "🟡 기관 매집(외국인 매도)"
     },
     {
      "tk": "095340.KQ",
@@ -3620,18 +3620,18 @@
        }
       ]
      },
-     "rs3": -12.4,
-     "rs6": 6.8,
+     "rs3": -20.4,
+     "rs6": -1.6,
      "gap": 12.3,
      "gaplvl": "H",
-     "from_high": -56.2,
+     "from_high": -59.5,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": 84.0,
+     "inst_net": -325.9,
+     "foreign_pct": 25.84375,
+     "supply": "🟢 외국인 매집"
     },
     {
      "tk": "104830.KQ",
@@ -3653,18 +3653,18 @@
        }
       ]
      },
-     "rs3": 28.1,
-     "rs6": 12.8,
+     "rs3": 14.0,
+     "rs6": 20.5,
      "gap": 10.9,
      "gaplvl": "H",
-     "from_high": -39.2,
+     "from_high": -42.3,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": 23.7,
+     "inst_net": -67.2,
+     "foreign_pct": 15.0703125,
+     "supply": "🟢 외국인 매집"
     },
     {
      "tk": "095610.KQ",
@@ -3686,18 +3686,18 @@
        }
       ]
      },
-     "rs3": -0.7,
-     "rs6": 3.2,
+     "rs3": -4.0,
+     "rs6": 8.7,
      "gap": 15.0,
      "gaplvl": "H",
-     "from_high": -53.1,
+     "from_high": -49.3,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": -497.3,
+     "inst_net": 597.7,
+     "foreign_pct": 8.5703125,
+     "supply": "🟡 기관 매집(외국인 매도)"
     },
     {
      "tk": "067310.KQ",
@@ -3719,18 +3719,18 @@
        }
       ]
      },
-     "rs3": -11.0,
-     "rs6": -7.7,
+     "rs3": -22.4,
+     "rs6": -11.6,
      "gap": 13.7,
      "gaplvl": "H",
-     "from_high": -57.3,
+     "from_high": -59.6,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": -219.0,
+     "inst_net": -418.5,
+     "foreign_pct": 17.390625,
+     "supply": "🔴 동반 순매도(이탈)"
     },
     {
      "tk": "042700.KS",
@@ -3752,18 +3752,18 @@
        }
       ]
      },
-     "rs3": 3.3,
-     "rs6": 1.7,
+     "rs3": -4.3,
+     "rs6": 1.9,
      "gap": 12.5,
      "gaplvl": "H",
-     "from_high": -56.6,
+     "from_high": -59.7,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": -45.9,
+     "inst_net": 110.2,
+     "foreign_pct": 7.19140625,
+     "supply": "🟡 기관 매집(외국인 매도)"
     },
     {
      "tk": "064760.KQ",
@@ -3785,18 +3785,18 @@
        }
       ]
      },
-     "rs3": -9.5,
-     "rs6": 10.6,
+     "rs3": -10.5,
+     "rs6": 9.1,
      "gap": 9.9,
      "gaplvl": "H",
-     "from_high": -48.5,
+     "from_high": -49.4,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": 370.2,
+     "inst_net": -323.0,
+     "foreign_pct": 69.0625,
+     "supply": "🟢 외국인 매집"
     },
     {
      "tk": "140860.KQ",
@@ -3818,18 +3818,18 @@
        }
       ]
      },
-     "rs3": -8.3,
-     "rs6": 15.3,
+     "rs3": -10.5,
+     "rs6": 7.8,
      "gap": 9.4,
      "gaplvl": "H",
-     "from_high": -48.6,
+     "from_high": -52.0,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": 59.4,
+     "inst_net": -190.4,
+     "foreign_pct": 38.28125,
+     "supply": "🟢 외국인 매집"
     },
     {
      "tk": "005290.KQ",
@@ -3851,18 +3851,18 @@
        }
       ]
      },
-     "rs3": 10.9,
-     "rs6": 1.8,
+     "rs3": -0.2,
+     "rs6": -0.6,
      "gap": 8.6,
      "gaplvl": "H",
-     "from_high": -46.4,
+     "from_high": -49.0,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": -23.4,
+     "inst_net": -46.4,
+     "foreign_pct": 11.40625,
+     "supply": "🔴 동반 순매도(이탈)"
     },
     {
      "tk": "089030.KQ",
@@ -3884,18 +3884,18 @@
        }
       ]
      },
-     "rs3": -3.3,
-     "rs6": 0.1,
+     "rs3": -8.9,
+     "rs6": 3.0,
      "gap": 11.5,
      "gaplvl": "H",
-     "from_high": -53.4,
+     "from_high": -56.3,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": -124.8,
+     "inst_net": -98.2,
+     "foreign_pct": 18.03125,
+     "supply": "🔴 동반 순매도(이탈)"
     },
     {
      "tk": "357780.KQ",
@@ -3917,18 +3917,18 @@
        }
       ]
      },
-     "rs3": -2.8,
-     "rs6": 4.7,
+     "rs3": -9.5,
+     "rs6": 9.4,
      "gap": 9.2,
      "gaplvl": "H",
-     "from_high": -51.9,
+     "from_high": -53.5,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": 138.6,
+     "inst_net": -335.3,
+     "foreign_pct": 31.3125,
+     "supply": "🟢 외국인 매집"
     },
     {
      "tk": "036930.KQ",
@@ -3950,18 +3950,18 @@
        }
       ]
      },
-     "rs3": -1.1,
-     "rs6": 16.7,
+     "rs3": -4.3,
+     "rs6": 18.7,
      "gap": 14.0,
      "gaplvl": "H",
-     "from_high": -45.5,
+     "from_high": -49.0,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": -352.0,
+     "inst_net": -293.9,
+     "foreign_pct": 7.5,
+     "supply": "🔴 동반 순매도(이탈)"
     },
     {
      "tk": "178320.KQ",
@@ -3983,18 +3983,18 @@
        }
       ]
      },
-     "rs3": 10.6,
-     "rs6": -12.0,
+     "rs3": 11.9,
+     "rs6": -10.6,
      "gap": 10.0,
      "gaplvl": "H",
-     "from_high": -63.5,
+     "from_high": -66.6,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": -90.7,
+     "inst_net": -44.4,
+     "foreign_pct": 11.4921875,
+     "supply": "🔴 동반 순매도(이탈)"
     },
     {
      "tk": "222800.KQ",
@@ -4016,18 +4016,18 @@
        }
       ]
      },
-     "rs3": 9.9,
-     "rs6": 31.2,
+     "rs3": -4.5,
+     "rs6": 26.7,
      "gap": 14.5,
      "gaplvl": "H",
-     "from_high": -37.4,
+     "from_high": -42.2,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": 144.9,
+     "inst_net": -966.8,
+     "foreign_pct": 9.9296875,
+     "supply": "🟢 외국인 매집"
     }
    ],
    "med": -5.4,
@@ -4059,18 +4059,18 @@
        }
       ]
      },
-     "rs3": -9.7,
-     "rs6": 2.1,
+     "rs3": 2.7,
+     "rs6": 11.7,
      "gap": 4.1,
      "gaplvl": "M",
-     "from_high": -54.5,
+     "from_high": -51.2,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": -628.4,
+     "inst_net": 529.7,
+     "foreign_pct": 19.875,
+     "supply": "🟡 기관 매집(외국인 매도)"
     },
     {
      "tk": "001040.KS",
@@ -4092,18 +4092,18 @@
        }
       ]
      },
-     "rs3": 15.4,
-     "rs6": 10.3,
+     "rs3": 23.6,
+     "rs6": 17.9,
      "gap": 6.1,
      "gaplvl": "M",
-     "from_high": -47.8,
+     "from_high": -45.5,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": -238.8,
+     "inst_net": 341.9,
+     "foreign_pct": 19.96875,
+     "supply": "🟡 기관 매집(외국인 매도)"
     },
     {
      "tk": "003550.KS",
@@ -4125,18 +4125,18 @@
        }
       ]
      },
-     "rs3": 15.8,
-     "rs6": 39.0,
+     "rs3": 24.5,
+     "rs6": 50.7,
      "gap": 6.2,
      "gaplvl": "M",
-     "from_high": -37.9,
+     "from_high": -34.2,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": -1388.5,
+     "inst_net": 1723.3,
+     "foreign_pct": 35.875,
+     "supply": "🟡 기관 매집(외국인 매도)"
     },
     {
      "tk": "034730.KS",
@@ -4158,18 +4158,18 @@
        }
       ]
      },
-     "rs3": 23.0,
-     "rs6": 22.8,
+     "rs3": 14.8,
+     "rs6": 15.6,
      "gap": 10.1,
      "gaplvl": "H",
      "from_high": -37.9,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": -2404.9,
+     "inst_net": 4099.6,
+     "foreign_pct": 29.6875,
+     "supply": "🟡 기관 매집(외국인 매도)"
     },
     {
      "tk": "004990.KS",
@@ -4191,18 +4191,18 @@
        }
       ]
      },
-     "rs3": 24.3,
-     "rs6": 39.1,
+     "rs3": 39.2,
+     "rs6": 54.2,
      "gap": 4.1,
      "gaplvl": "M",
-     "from_high": -32.9,
+     "from_high": -26.7,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": -25.8,
+     "inst_net": 333.3,
+     "foreign_pct": 9.2734375,
+     "supply": "🟡 기관 매집(외국인 매도)"
     }
    ],
    "med": -6.7,
@@ -4234,18 +4234,18 @@
        }
       ]
      },
-     "rs3": 12.9,
-     "rs6": 48.0,
+     "rs3": 17.1,
+     "rs6": 37.6,
      "gap": 5.3,
      "gaplvl": "M",
-     "from_high": -26.4,
+     "from_high": -29.9,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": 878.0,
+     "inst_net": -1356.6,
+     "foreign_pct": 18.546875,
+     "supply": "🟢 외국인 매집"
     },
     {
      "tk": "004370.KS",
@@ -4267,18 +4267,18 @@
        }
       ]
      },
-     "rs3": 9.4,
-     "rs6": 37.9,
+     "rs3": 16.6,
+     "rs6": 44.4,
      "gap": 2.4,
      "gaplvl": "L",
-     "from_high": -26.6,
+     "from_high": -24.6,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": 156.8,
+     "inst_net": -263.5,
+     "foreign_pct": 24.25,
+     "supply": "🟢 외국인 매집"
     },
     {
      "tk": "033780.KS",
@@ -4300,18 +4300,18 @@
        }
       ]
      },
-     "rs3": 17.4,
-     "rs6": 35.8,
+     "rs3": 19.2,
+     "rs6": 36.3,
      "gap": 2.3,
      "gaplvl": "L",
-     "from_high": -17.7,
+     "from_high": -18.9,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": -1184.3,
+     "inst_net": -746.6,
+     "foreign_pct": 49.5,
+     "supply": "🔴 동반 순매도(이탈)"
     },
     {
      "tk": "271560.KS",
@@ -4333,18 +4333,18 @@
        }
       ]
      },
-     "rs3": 26.6,
-     "rs6": 33.0,
+     "rs3": 33.5,
+     "rs6": 34.8,
      "gap": 1.8,
      "gaplvl": "L",
-     "from_high": -19.5,
+     "from_high": -19.2,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": -271.6,
+     "inst_net": 374.6,
+     "foreign_pct": 38.125,
+     "supply": "🟡 기관 매집(외국인 매도)"
     },
     {
      "tk": "001680.KS",
@@ -4366,18 +4366,18 @@
        }
       ]
      },
-     "rs3": 13.8,
-     "rs6": 34.8,
+     "rs3": 21.9,
+     "rs6": 41.7,
      "gap": 2.1,
      "gaplvl": "L",
-     "from_high": -30.6,
+     "from_high": -27.3,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": 79.0,
+     "inst_net": -106.8,
+     "foreign_pct": 16.75,
+     "supply": "🟢 외국인 매집"
     },
     {
      "tk": "097950.KS",
@@ -4399,18 +4399,18 @@
        }
       ]
      },
-     "rs3": 27.9,
-     "rs6": 40.6,
+     "rs3": 34.1,
+     "rs6": 39.9,
      "gap": 3.9,
      "gaplvl": "L",
-     "from_high": -24.8,
+     "from_high": -23.1,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": 543.6,
+     "inst_net": -253.7,
+     "foreign_pct": 13.859375,
+     "supply": "🟢 외국인 매집"
     },
     {
      "tk": "007310.KS",
@@ -4432,18 +4432,18 @@
        }
       ]
      },
-     "rs3": 19.0,
-     "rs6": 40.0,
+     "rs3": 30.0,
+     "rs6": 46.3,
      "gap": 3.4,
      "gaplvl": "L",
-     "from_high": -25.0,
+     "from_high": -21.2,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": -40.8,
+     "inst_net": 20.6,
+     "foreign_pct": 10.9296875,
+     "supply": "🟡 기관 매집(외국인 매도)"
     },
     {
      "tk": "005180.KS",
@@ -4465,18 +4465,18 @@
        }
       ]
      },
-     "rs3": 18.0,
-     "rs6": 64.0,
+     "rs3": 25.1,
+     "rs6": 69.4,
      "gap": 3.5,
      "gaplvl": "L",
-     "from_high": -14.5,
+     "from_high": -13.1,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": 40.9,
+     "inst_net": -3.5,
+     "foreign_pct": 28.515625,
+     "supply": "🟢 외국인 매집"
     },
     {
      "tk": "280360.KS",
@@ -4498,18 +4498,18 @@
        }
       ]
      },
-     "rs3": 31.2,
-     "rs6": 82.1,
+     "rs3": 40.9,
+     "rs6": 92.1,
      "gap": 7.0,
      "gaplvl": "M",
-     "from_high": -8.3,
+     "from_high": -7.0,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": 62.1,
+     "inst_net": 20.4,
+     "foreign_pct": 14.140625,
+     "supply": "🟢 쌍끌이 매집(외국인+기관)"
     }
    ],
    "med": -7.7,
@@ -4541,18 +4541,18 @@
        }
       ]
      },
-     "rs3": 56.2,
-     "rs6": 74.0,
+     "rs3": 66.7,
+     "rs6": 102.0,
      "gap": 7.3,
      "gaplvl": "M",
-     "from_high": -21.4,
+     "from_high": -15.5,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": -132.3,
+     "inst_net": 3171.0,
+     "foreign_pct": 18.625,
+     "supply": "🟡 기관 매집(외국인 매도)"
     },
     {
      "tk": "307950.KS",
@@ -4574,18 +4574,18 @@
        }
       ]
      },
-     "rs3": 38.9,
-     "rs6": 7.7,
+     "rs3": 60.4,
+     "rs6": 32.7,
      "gap": 10.3,
      "gaplvl": "H",
-     "from_high": -55.6,
+     "from_high": -46.7,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": -579.2,
+     "inst_net": 1883.7,
+     "foreign_pct": 1.580078125,
+     "supply": "🟡 기관 매집(외국인 매도)"
     },
     {
      "tk": "030520.KQ",
@@ -4607,18 +4607,18 @@
        }
       ]
      },
-     "rs3": 40.4,
-     "rs6": 48.1,
+     "rs3": 48.9,
+     "rs6": 56.7,
      "gap": 10.7,
      "gaplvl": "H",
-     "from_high": -26.0,
+     "from_high": -21.5,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": 16.5,
+     "inst_net": 117.1,
+     "foreign_pct": 5.26953125,
+     "supply": "🟢 쌍끌이 매집(외국인+기관)"
     },
     {
      "tk": "022100.KS",
@@ -4640,18 +4640,18 @@
        }
       ]
      },
-     "rs3": 40.3,
-     "rs6": 38.1,
+     "rs3": 50.0,
+     "rs6": 50.6,
      "gap": 6.6,
      "gaplvl": "M",
-     "from_high": -42.3,
+     "from_high": -42.6,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": 17.4,
+     "inst_net": 424.8,
+     "foreign_pct": 3.779296875,
+     "supply": "🟢 쌍끌이 매집(외국인+기관)"
     }
    ],
    "med": -8.8,
@@ -4683,18 +4683,18 @@
        }
       ]
      },
-     "rs3": -2.0,
-     "rs6": -10.3,
+     "rs3": -9.7,
+     "rs6": -11.3,
      "gap": 14.9,
      "gaplvl": "H",
-     "from_high": -57.0,
+     "from_high": -58.6,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": -1016.9,
+     "inst_net": 4536.3,
+     "foreign_pct": 35.0,
+     "supply": "🟡 기관 매집(외국인 매도)"
     },
     {
      "tk": "011070.KS",
@@ -4716,18 +4716,18 @@
        }
       ]
      },
-     "rs3": -11.9,
-     "rs6": -29.6,
+     "rs3": -3.1,
+     "rs6": -20.6,
      "gap": 9.6,
      "gaplvl": "H",
-     "from_high": -78.9,
+     "from_high": -75.9,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": -371.1,
+     "inst_net": 528.7,
+     "foreign_pct": 26.1875,
+     "supply": "🟡 기관 매집(외국인 매도)"
     },
     {
      "tk": "066570.KS",
@@ -4749,18 +4749,18 @@
        }
       ]
      },
-     "rs3": 6.2,
-     "rs6": 16.3,
+     "rs3": 13.0,
+     "rs6": 28.0,
      "gap": 8.3,
      "gaplvl": "H",
-     "from_high": -58.7,
+     "from_high": -54.6,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": -376.9,
+     "inst_net": 2763.0,
+     "foreign_pct": 29.234375,
+     "supply": "🟡 기관 매집(외국인 매도)"
     }
    ],
    "med": -9.1,
@@ -4792,18 +4792,18 @@
        }
       ]
      },
-     "rs3": 10.6,
-     "rs6": 43.9,
+     "rs3": 23.3,
+     "rs6": 52.1,
      "gap": 6.7,
      "gaplvl": "M",
-     "from_high": -30.1,
+     "from_high": -26.2,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": 361.6,
+     "inst_net": -246.8,
+     "foreign_pct": 19.28125,
+     "supply": "🟢 외국인 매집"
     },
     {
      "tk": "005880.KS",
@@ -4825,18 +4825,18 @@
        }
       ]
      },
-     "rs3": 19.5,
-     "rs6": 40.3,
+     "rs3": 28.3,
+     "rs6": 46.8,
      "gap": 2.5,
      "gaplvl": "L",
-     "from_high": -36.7,
+     "from_high": -35.5,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": 14.7,
+     "inst_net": -15.7,
+     "foreign_pct": 12.6015625,
+     "supply": "🟢 외국인 매집"
     },
     {
      "tk": "011200.KS",
@@ -4858,18 +4858,18 @@
        }
       ]
      },
-     "rs3": 34.1,
-     "rs6": 56.5,
+     "rs3": 42.8,
+     "rs6": 67.0,
      "gap": 3.9,
      "gaplvl": "L",
-     "from_high": -8.5,
+     "from_high": -3.8,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": 1345.1,
+     "inst_net": 244.3,
+     "foreign_pct": 10.296875,
+     "supply": "🟢 쌍끌이 매집(외국인+기관)"
     }
    ],
    "med": -9.7,
@@ -4901,18 +4901,18 @@
        }
       ]
      },
-     "rs3": 11.6,
-     "rs6": 34.4,
+     "rs3": 26.8,
+     "rs6": 49.6,
      "gap": 6.1,
      "gaplvl": "M",
-     "from_high": -35.6,
+     "from_high": -31.5,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": 218.1,
+     "inst_net": 112.0,
+     "foreign_pct": 15.0703125,
+     "supply": "🟢 쌍끌이 매집(외국인+기관)"
     },
     {
      "tk": "010130.KS",
@@ -4934,18 +4934,18 @@
        }
       ]
      },
-     "rs3": 12.0,
-     "rs6": 26.9,
-     "gap": 6.7,
-     "gaplvl": "M",
-     "from_high": -53.2,
+     "rs3": 16.3,
+     "rs6": 31.1,
+     "gap": 10.0,
+     "gaplvl": "H",
+     "from_high": -53.0,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": -749.9,
+     "inst_net": 901.4,
+     "foreign_pct": 27.140625,
+     "supply": "🟡 기관 매집(외국인 매도)"
     },
     {
      "tk": "005490.KS",
@@ -4967,18 +4967,18 @@
        }
       ]
      },
-     "rs3": 9.1,
-     "rs6": 21.0,
+     "rs3": 17.9,
+     "rs6": 25.9,
      "gap": 5.5,
      "gaplvl": "M",
-     "from_high": -47.8,
+     "from_high": -47.1,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": -1256.7,
+     "inst_net": -302.2,
+     "foreign_pct": 30.953125,
+     "supply": "🔴 동반 순매도(이탈)"
     },
     {
      "tk": "103140.KS",
@@ -5000,18 +5000,18 @@
        }
       ]
      },
-     "rs3": -8.4,
-     "rs6": 17.1,
+     "rs3": -0.5,
+     "rs6": 20.8,
      "gap": 6.9,
      "gaplvl": "M",
-     "from_high": -59.3,
+     "from_high": -57.4,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": 74.2,
+     "inst_net": -66.5,
+     "foreign_pct": 13.5234375,
+     "supply": "🟢 외국인 매집"
     },
     {
      "tk": "000670.KS",
@@ -5033,18 +5033,18 @@
        }
       ]
      },
-     "rs3": -12.8,
-     "rs6": 8.5,
+     "rs3": -0.7,
+     "rs6": 16.7,
      "gap": 10.4,
      "gaplvl": "H",
-     "from_high": -58.5,
+     "from_high": -55.9,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": 50.3,
+     "inst_net": -92.7,
+     "foreign_pct": 16.015625,
+     "supply": "🟢 외국인 매집"
     }
    ],
    "med": -12.8,
@@ -5076,18 +5076,18 @@
        }
       ]
      },
-     "rs3": 14.0,
-     "rs6": 29.8,
+     "rs3": 32.8,
+     "rs6": 44.6,
      "gap": 2.8,
      "gaplvl": "L",
-     "from_high": -32.8,
+     "from_high": -24.8,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": -267.7,
+     "inst_net": 273.0,
+     "foreign_pct": 28.265625,
+     "supply": "🟡 기관 매집(외국인 매도)"
     },
     {
      "tk": "020000.KS",
@@ -5109,18 +5109,18 @@
        }
       ]
      },
-     "rs3": 31.1,
-     "rs6": 24.5,
+     "rs3": 18.4,
+     "rs6": 26.7,
      "gap": 3.0,
      "gaplvl": "L",
-     "from_high": -39.4,
+     "from_high": -36.1,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": 0.4,
+     "inst_net": -17.2,
+     "foreign_pct": 23.921875,
+     "supply": "🟢 외국인 매집"
     },
     {
      "tk": "105630.KS",
@@ -5142,18 +5142,18 @@
        }
       ]
      },
-     "rs3": 9.6,
-     "rs6": 33.2,
+     "rs3": 19.0,
+     "rs6": 35.9,
      "gap": 2.7,
      "gaplvl": "L",
-     "from_high": -48.5,
+     "from_high": -47.2,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": -19.2,
+     "inst_net": -5.5,
+     "foreign_pct": 4.55859375,
+     "supply": "🔴 동반 순매도(이탈)"
     }
    ],
    "med": -18.2,
@@ -5185,18 +5185,18 @@
        }
       ]
      },
-     "rs3": 1.2,
-     "rs6": 9.3,
+     "rs3": 3.9,
+     "rs6": 10.3,
      "gap": 15.3,
      "gaplvl": "H",
-     "from_high": -51.4,
+     "from_high": -51.0,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": 235.9,
+     "inst_net": 1011.1,
+     "foreign_pct": 18.546875,
+     "supply": "🟢 쌍끌이 매집(외국인+기관)"
     },
     {
      "tk": "000150.KS",
@@ -5218,18 +5218,18 @@
        }
       ]
      },
-     "rs3": -27.7,
-     "rs6": -13.5,
+     "rs3": -27.9,
+     "rs6": -15.9,
      "gap": 18.7,
      "gaplvl": "H",
-     "from_high": -69.5,
+     "from_high": -69.6,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": -1035.0,
+     "inst_net": 964.5,
+     "foreign_pct": 19.390625,
+     "supply": "🟡 기관 매집(외국인 매도)"
     },
     {
      "tk": "006260.KS",
@@ -5251,18 +5251,18 @@
        }
       ]
      },
-     "rs3": -2.5,
-     "rs6": -1.5,
+     "rs3": 1.2,
+     "rs6": 7.4,
      "gap": 10.1,
      "gaplvl": "H",
-     "from_high": -59.9,
+     "from_high": -57.4,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": -404.1,
+     "inst_net": 863.3,
+     "foreign_pct": 16.1875,
+     "supply": "🟡 기관 매집(외국인 매도)"
     },
     {
      "tk": "267270.KS",
@@ -5284,18 +5284,18 @@
        }
       ]
      },
-     "rs3": -15.0,
-     "rs6": 4.7,
+     "rs3": -3.7,
+     "rs6": 15.3,
      "gap": 7.2,
      "gaplvl": "M",
-     "from_high": -56.6,
+     "from_high": -55.2,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": -214.1,
+     "inst_net": 114.1,
+     "foreign_pct": 14.3671875,
+     "supply": "🟡 기관 매집(외국인 매도)"
     },
     {
      "tk": "241560.KS",
@@ -5317,18 +5317,18 @@
        }
       ]
      },
-     "rs3": 1.1,
-     "rs6": 16.1,
+     "rs3": 12.8,
+     "rs6": 20.7,
      "gap": 4.4,
      "gaplvl": "M",
-     "from_high": -38.9,
+     "from_high": -35.4,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": -88.2,
+     "inst_net": 155.4,
+     "foreign_pct": 37.90625,
+     "supply": "🟡 기관 매집(외국인 매도)"
     },
     {
      "tk": "034020.KS",
@@ -5350,18 +5350,18 @@
        }
       ]
      },
-     "rs3": -16.5,
-     "rs6": -4.1,
+     "rs3": -4.9,
+     "rs6": 1.4,
      "gap": 8.8,
      "gaplvl": "H",
-     "from_high": -63.0,
+     "from_high": -59.8,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": -743.5,
+     "inst_net": 670.9,
+     "foreign_pct": 21.640625,
+     "supply": "🟡 기관 매집(외국인 매도)"
     },
     {
      "tk": "042670.KS",
@@ -5426,18 +5426,18 @@
        }
       ]
      },
-     "rs3": 5.7,
-     "rs6": 0.9,
+     "rs3": 11.5,
+     "rs6": -2.8,
      "gap": 10.2,
      "gaplvl": "H",
-     "from_high": -66.2,
+     "from_high": -66.1,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": -193.7,
+     "inst_net": 197.0,
+     "foreign_pct": 66.5,
+     "supply": "🟡 기관 매집(외국인 매도)"
     },
     {
      "tk": "145720.KS",
@@ -5459,18 +5459,18 @@
        }
       ]
      },
-     "rs3": 42.7,
-     "rs6": 45.0,
+     "rs3": 50.6,
+     "rs6": 52.5,
      "gap": 5.4,
      "gaplvl": "M",
-     "from_high": -21.6,
+     "from_high": -20.7,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": -43.8,
+     "inst_net": 145.0,
+     "foreign_pct": 9.1484375,
+     "supply": "🟡 기관 매집(외국인 매도)"
     },
     {
      "tk": "041960.KQ",
@@ -5492,18 +5492,18 @@
        }
       ]
      },
-     "rs3": 21.3,
-     "rs6": 51.1,
+     "rs3": 15.6,
+     "rs6": 47.2,
      "gap": 6.4,
      "gaplvl": "M",
-     "from_high": -20.8,
+     "from_high": -25.2,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": -21.6,
+     "inst_net": 1.7,
+     "foreign_pct": 4.078125,
+     "supply": "🟡 기관 매집(외국인 매도)"
     },
     {
      "tk": "287410.KQ",
@@ -5568,18 +5568,18 @@
        }
       ]
      },
-     "rs3": 8.9,
-     "rs6": 11.8,
+     "rs3": 18.0,
+     "rs6": 14.9,
      "gap": 7.3,
      "gaplvl": "M",
-     "from_high": -61.5,
+     "from_high": -59.9,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": -576.2,
+     "inst_net": 678.5,
+     "foreign_pct": 19.6875,
+     "supply": "🟡 기관 매집(외국인 매도)"
     },
     {
      "tk": "036460.KS",
@@ -5601,18 +5601,18 @@
        }
       ]
      },
-     "rs3": 20.8,
-     "rs6": 46.2,
+     "rs3": 33.5,
+     "rs6": 56.7,
      "gap": 2.9,
      "gaplvl": "L",
-     "from_high": -23.1,
+     "from_high": -17.5,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": 284.0,
+     "inst_net": 141.6,
+     "foreign_pct": 14.6328125,
+     "supply": "🟢 쌍끌이 매집(외국인+기관)"
     },
     {
      "tk": "051600.KS",
@@ -5634,18 +5634,18 @@
        }
       ]
      },
-     "rs3": 1.6,
-     "rs6": 17.3,
+     "rs3": 9.3,
+     "rs6": 23.3,
      "gap": 3.4,
      "gaplvl": "L",
-     "from_high": -45.6,
+     "from_high": -44.8,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": 47.2,
+     "inst_net": -35.4,
+     "foreign_pct": 7.48046875,
+     "supply": "🟢 외국인 매집"
     },
     {
      "tk": "052690.KS",
@@ -5667,18 +5667,18 @@
        }
       ]
      },
-     "rs3": -17.1,
-     "rs6": 4.1,
+     "rs3": -8.9,
+     "rs6": 16.2,
      "gap": 8.8,
      "gaplvl": "H",
-     "from_high": -58.7,
+     "from_high": -57.7,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": 142.7,
+     "inst_net": -121.2,
+     "foreign_pct": 14.0,
+     "supply": "🟢 외국인 매집"
     }
    ],
    "med": -26.8,
@@ -5710,18 +5710,18 @@
        }
       ]
      },
-     "rs3": 13.3,
-     "rs6": 9.5,
+     "rs3": 4.9,
+     "rs6": 10.5,
      "gap": 7.2,
      "gaplvl": "M",
-     "from_high": -43.2,
+     "from_high": -45.8,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": 213.3,
+     "inst_net": -202.0,
+     "foreign_pct": 42.90625,
+     "supply": "🟢 외국인 매집"
     },
     {
      "tk": "011780.KS",
@@ -5743,18 +5743,18 @@
        }
       ]
      },
-     "rs3": 8.3,
-     "rs6": 24.5,
+     "rs3": 17.3,
+     "rs6": 27.0,
      "gap": 2.5,
      "gaplvl": "L",
-     "from_high": -33.4,
+     "from_high": -31.9,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": -248.9,
+     "inst_net": 260.2,
+     "foreign_pct": 28.0625,
+     "supply": "🟡 기관 매집(외국인 매도)"
     },
     {
      "tk": "002380.KS",
@@ -5776,18 +5776,18 @@
        }
       ]
      },
-     "rs3": 21.0,
-     "rs6": 29.1,
+     "rs3": 26.4,
+     "rs6": 39.0,
      "gap": 6.7,
      "gaplvl": "M",
-     "from_high": -34.3,
+     "from_high": -30.8,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": -85.7,
+     "inst_net": 317.5,
+     "foreign_pct": 22.03125,
+     "supply": "🟡 기관 매집(외국인 매도)"
     },
     {
      "tk": "298050.KS",
@@ -5809,18 +5809,18 @@
        }
       ]
      },
-     "rs3": 33.1,
-     "rs6": 38.3,
+     "rs3": 48.9,
+     "rs6": 53.6,
      "gap": 5.3,
      "gaplvl": "M",
-     "from_high": -34.3,
+     "from_high": -30.5,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": -14.4,
+     "inst_net": 26.4,
+     "foreign_pct": 7.53125,
+     "supply": "🟡 기관 매집(외국인 매도)"
     },
     {
      "tk": "120110.KS",
@@ -5842,18 +5842,18 @@
        }
       ]
      },
-     "rs3": -12.0,
-     "rs6": -0.3,
+     "rs3": -3.2,
+     "rs6": -1.8,
      "gap": 6.7,
      "gaplvl": "M",
-     "from_high": -64.2,
+     "from_high": -62.4,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": 90.1,
+     "inst_net": -138.9,
+     "foreign_pct": 22.6875,
+     "supply": "🟢 외국인 매집"
     },
     {
      "tk": "285130.KS",
@@ -5875,18 +5875,18 @@
        }
       ]
      },
-     "rs3": 10.3,
-     "rs6": 46.7,
+     "rs3": 18.4,
+     "rs6": 56.8,
      "gap": 6.8,
      "gaplvl": "M",
-     "from_high": -35.3,
+     "from_high": -34.1,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": 47.2,
+     "inst_net": -9.7,
+     "foreign_pct": 11.828125,
+     "supply": "🟢 외국인 매집"
     },
     {
      "tk": "298000.KS",
@@ -5908,18 +5908,18 @@
        }
       ]
      },
-     "rs3": -18.6,
-     "rs6": -13.8,
+     "rs3": -8.8,
+     "rs6": -5.6,
      "gap": 15.9,
      "gaplvl": "H",
-     "from_high": -59.5,
+     "from_high": -57.2,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": 3.8,
+     "inst_net": -1.5,
+     "foreign_pct": 1.9296875,
+     "supply": "🟢 외국인 매집"
     },
     {
      "tk": "011170.KS",
@@ -5941,18 +5941,18 @@
        }
       ]
      },
-     "rs3": 9.2,
-     "rs6": 12.0,
+     "rs3": 23.9,
+     "rs6": 24.5,
      "gap": 4.7,
      "gaplvl": "M",
-     "from_high": -55.0,
+     "from_high": -50.6,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": -97.1,
+     "inst_net": 191.7,
+     "foreign_pct": 19.15625,
+     "supply": "🟡 기관 매집(외국인 매도)"
     }
    ],
    "med": -29.7,
@@ -5984,18 +5984,18 @@
        }
       ]
      },
-     "rs3": 0.3,
-     "rs6": -8.6,
+     "rs3": 21.2,
+     "rs6": 6.0,
      "gap": 7.7,
      "gaplvl": "M",
-     "from_high": -63.1,
+     "from_high": -55.8,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": -77.1,
+     "inst_net": 2644.6,
+     "foreign_pct": 23.703125,
+     "supply": "🟡 기관 매집(외국인 매도)"
     },
     {
      "tk": "000270.KS",
@@ -6017,18 +6017,18 @@
        }
       ]
      },
-     "rs3": 4.2,
-     "rs6": 5.9,
+     "rs3": 24.5,
+     "rs6": 21.1,
      "gap": 4.9,
      "gaplvl": "M",
-     "from_high": -51.2,
+     "from_high": -43.5,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": -1314.7,
+     "inst_net": 2393.3,
+     "foreign_pct": 38.53125,
+     "supply": "🟡 기관 매집(외국인 매도)"
     }
    ],
    "med": -30.2,
@@ -6060,18 +6060,18 @@
        }
       ]
      },
-     "rs3": 10.9,
-     "rs6": 36.5,
-     "gap": 4.8,
+     "rs3": 24.3,
+     "rs6": 49.3,
+     "gap": 5.2,
      "gaplvl": "M",
-     "from_high": -41.2,
+     "from_high": -37.2,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": -219.3,
+     "inst_net": 605.0,
+     "foreign_pct": 6.2890625,
+     "supply": "🟡 기관 매집(외국인 매도)"
     },
     {
      "tk": "001250.KS",
@@ -6093,18 +6093,18 @@
        }
       ]
      },
-     "rs3": 28.4,
-     "rs6": 33.9,
+     "rs3": 33.0,
+     "rs6": 42.3,
      "gap": 6.8,
      "gaplvl": "M",
-     "from_high": -50.7,
+     "from_high": -50.8,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": 10.2,
+     "inst_net": 23.7,
+     "foreign_pct": 4.078125,
+     "supply": "🟢 쌍끌이 매집(외국인+기관)"
     },
     {
      "tk": "001120.KS",
@@ -6126,18 +6126,18 @@
        }
       ]
      },
-     "rs3": 2.3,
-     "rs6": 30.8,
+     "rs3": 12.5,
+     "rs6": 38.4,
      "gap": 5.6,
      "gaplvl": "M",
-     "from_high": -42.7,
+     "from_high": -40.0,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": 26.6,
+     "inst_net": -139.5,
+     "foreign_pct": 25.703125,
+     "supply": "🟢 외국인 매집"
     }
    ],
    "med": -32.8,
@@ -6169,18 +6169,18 @@
        }
       ]
      },
-     "rs3": 29.6,
-     "rs6": 37.7,
+     "rs3": 37.4,
+     "rs6": 49.4,
      "gap": 13.7,
      "gaplvl": "H",
-     "from_high": -52.1,
+     "from_high": -50.5,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": -10.7,
+     "inst_net": -0.1,
+     "foreign_pct": 6.76171875,
+     "supply": "🔴 동반 순매도(이탈)"
     },
     {
      "tk": "095660.KQ",
@@ -6202,18 +6202,18 @@
        }
       ]
      },
-     "rs3": 11.7,
-     "rs6": 29.5,
+     "rs3": 18.9,
+     "rs6": 35.8,
      "gap": 2.1,
      "gaplvl": "L",
-     "from_high": -48.9,
+     "from_high": -47.3,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": -19.2,
+     "inst_net": 10.0,
+     "foreign_pct": 19.296875,
+     "supply": "🟡 기관 매집(외국인 매도)"
     },
     {
      "tk": "251270.KS",
@@ -6235,18 +6235,18 @@
        }
       ]
      },
-     "rs3": 14.1,
-     "rs6": 21.1,
+     "rs3": 20.0,
+     "rs6": 27.3,
      "gap": 6.5,
      "gaplvl": "M",
-     "from_high": -46.3,
+     "from_high": -44.5,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": -83.5,
+     "inst_net": 92.6,
+     "foreign_pct": 14.8125,
+     "supply": "🟡 기관 매집(외국인 매도)"
     },
     {
      "tk": "259960.KS",
@@ -6268,18 +6268,18 @@
        }
       ]
      },
-     "rs3": 20.7,
-     "rs6": 27.4,
+     "rs3": 27.4,
+     "rs6": 30.3,
      "gap": 6.0,
      "gaplvl": "M",
-     "from_high": -33.5,
+     "from_high": -32.9,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": -946.9,
+     "inst_net": -490.5,
+     "foreign_pct": 42.875,
+     "supply": "🔴 동반 순매도(이탈)"
     },
     {
      "tk": "078340.KQ",
@@ -6301,18 +6301,18 @@
        }
       ]
      },
-     "rs3": 10.0,
-     "rs6": 59.1,
+     "rs3": 8.2,
+     "rs6": 58.7,
      "gap": 4.4,
      "gaplvl": "M",
-     "from_high": -23.1,
+     "from_high": -25.2,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": 71.9,
+     "inst_net": -17.5,
+     "foreign_pct": 16.625,
+     "supply": "🟢 외국인 매집"
     },
     {
      "tk": "036570.KS",
@@ -6334,18 +6334,18 @@
        }
       ]
      },
-     "rs3": 11.5,
-     "rs6": 14.2,
+     "rs3": 14.4,
+     "rs6": 16.1,
      "gap": 8.4,
      "gaplvl": "H",
-     "from_high": -47.3,
+     "from_high": -45.8,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": 246.9,
+     "inst_net": -8.6,
+     "foreign_pct": 39.65625,
+     "supply": "🟢 외국인 매집"
     },
     {
      "tk": "225570.KQ",
@@ -6367,18 +6367,18 @@
        }
       ]
      },
-     "rs3": -12.6,
-     "rs6": 22.3,
+     "rs3": 0.1,
+     "rs6": 34.7,
      "gap": 10.2,
      "gaplvl": "H",
-     "from_high": -46.6,
+     "from_high": -41.4,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": 39.6,
+     "inst_net": -45.1,
+     "foreign_pct": 3.26953125,
+     "supply": "🟢 외국인 매집"
     },
     {
      "tk": "263750.KQ",
@@ -6400,18 +6400,18 @@
        }
       ]
      },
-     "rs3": 9.7,
-     "rs6": 19.9,
+     "rs3": 13.7,
+     "rs6": 21.0,
      "gap": 6.6,
      "gaplvl": "M",
      "from_high": -59.5,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": -46.3,
+     "inst_net": 84.8,
+     "foreign_pct": 5.37890625,
+     "supply": "🟡 기관 매집(외국인 매도)"
     },
     {
      "tk": "293490.KQ",
@@ -6433,18 +6433,18 @@
        }
       ]
      },
-     "rs3": 42.1,
-     "rs6": 72.0,
+     "rs3": 58.7,
+     "rs6": 81.3,
      "gap": 4.6,
      "gaplvl": "M",
-     "from_high": -36.4,
+     "from_high": -33.6,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": 173.8,
+     "inst_net": -69.9,
+     "foreign_pct": 5.73046875,
+     "supply": "🟢 외국인 매집"
     },
     {
      "tk": "192080.KQ",
@@ -6474,10 +6474,10 @@
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": 37.5,
+     "inst_net": -49.2,
+     "foreign_pct": 23.0625,
+     "supply": "🟢 외국인 매집"
     }
    ],
    "med": -52.2,
@@ -6509,18 +6509,18 @@
        }
       ]
      },
-     "rs3": 25.1,
-     "rs6": 36.0,
+     "rs3": 21.5,
+     "rs6": 35.4,
      "gap": 8.4,
      "gaplvl": "H",
-     "from_high": -38.1,
+     "from_high": -43.1,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": 758.5,
+     "inst_net": -511.0,
+     "foreign_pct": 9.5,
+     "supply": "🟢 외국인 매집"
     },
     {
      "tk": "247540.KQ",
@@ -6542,18 +6542,18 @@
        }
       ]
      },
-     "rs3": 21.1,
-     "rs6": 2.9,
+     "rs3": 17.7,
+     "rs6": 2.6,
      "gap": 7.8,
      "gaplvl": "M",
-     "from_high": -59.7,
+     "from_high": -61.6,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": -15.0,
+     "inst_net": 195.5,
+     "foreign_pct": 14.40625,
+     "supply": "🟡 기관 매집(외국인 매도)"
     },
     {
      "tk": "137400.KQ",
@@ -6576,17 +6576,17 @@
       ]
      },
      "rs3": 18.5,
-     "rs6": 10.6,
+     "rs6": 10.5,
      "gap": 7.1,
      "gaplvl": "M",
-     "from_high": -55.9,
+     "from_high": -57.2,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": 3.3,
+     "inst_net": 23.0,
+     "foreign_pct": 2.26953125,
+     "supply": "🟢 쌍끌이 매집(외국인+기관)"
     },
     {
      "tk": "137950.KQ",
@@ -6608,18 +6608,18 @@
        }
       ]
      },
-     "rs3": 0.4,
-     "rs6": 46.4,
+     "rs3": 10.4,
+     "rs6": 48.2,
      "gap": 6.3,
      "gaplvl": "M",
-     "from_high": -49.7,
+     "from_high": -48.1,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": -1.0,
+     "inst_net": 0.5,
+     "foreign_pct": 4.73828125,
+     "supply": "🟡 기관 매집(외국인 매도)"
     },
     {
      "tk": "086520.KQ",
@@ -6641,18 +6641,18 @@
        }
       ]
      },
-     "rs3": 12.0,
-     "rs6": 6.6,
+     "rs3": 13.0,
+     "rs6": 4.1,
      "gap": 7.0,
      "gaplvl": "M",
-     "from_high": -61.0,
+     "from_high": -63.1,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": -158.5,
+     "inst_net": 40.2,
+     "foreign_pct": 17.59375,
+     "supply": "🟡 기관 매집(외국인 매도)"
     },
     {
      "tk": "005070.KS",
@@ -6674,18 +6674,18 @@
        }
       ]
      },
-     "rs3": 13.1,
-     "rs6": 26.1,
+     "rs3": 7.9,
+     "rs6": 25.9,
      "gap": 8.7,
      "gaplvl": "H",
-     "from_high": -45.6,
+     "from_high": -49.2,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": 26.5,
+     "inst_net": -19.1,
+     "foreign_pct": 5.98046875,
+     "supply": "🟢 외국인 매집"
     },
     {
      "tk": "278280.KQ",
@@ -6707,18 +6707,18 @@
        }
       ]
      },
-     "rs3": -1.0,
-     "rs6": 13.1,
+     "rs3": -1.4,
+     "rs6": 0.8,
      "gap": 11.0,
      "gaplvl": "H",
-     "from_high": -60.5,
+     "from_high": -64.9,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": -29.2,
+     "inst_net": -5.0,
+     "foreign_pct": 3.55078125,
+     "supply": "🔴 동반 순매도(이탈)"
     },
     {
      "tk": "066970.KS",
@@ -6740,18 +6740,18 @@
        }
       ]
      },
-     "rs3": -10.1,
-     "rs6": 2.2,
+     "rs3": -11.3,
+     "rs6": -0.9,
      "gap": 10.2,
      "gaplvl": "H",
-     "from_high": -65.8,
+     "from_high": -68.9,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": -353.9,
+     "inst_net": -120.3,
+     "foreign_pct": 14.2890625,
+     "supply": "🔴 동반 순매도(이탈)"
     },
     {
      "tk": "348370.KQ",
@@ -6773,18 +6773,18 @@
        }
       ]
      },
-     "rs3": -42.3,
-     "rs6": -33.3,
+     "rs3": -38.9,
+     "rs6": -35.3,
      "gap": 6.5,
      "gaplvl": "M",
      "from_high": -93.0,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": 41.9,
+     "inst_net": -54.7,
+     "foreign_pct": 3.2109375,
+     "supply": "🟢 외국인 매집"
     },
     {
      "tk": "020150.KS",
@@ -6806,18 +6806,18 @@
        }
       ]
      },
-     "rs3": 46.3,
-     "rs6": 38.9,
+     "rs3": 39.6,
+     "rs6": 39.2,
      "gap": 9.5,
      "gaplvl": "H",
-     "from_high": -39.0,
+     "from_high": -42.9,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": -169.6,
+     "inst_net": 381.0,
+     "foreign_pct": 6.078125,
+     "supply": "🟡 기관 매집(외국인 매도)"
     }
    ],
    "med": -53.4,
@@ -6849,18 +6849,18 @@
        }
       ]
      },
-     "rs3": 24.8,
-     "rs6": 47.6,
+     "rs3": 21.6,
+     "rs6": 48.7,
      "gap": 6.1,
      "gaplvl": "M",
      "from_high": -10.3,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": 797.1,
+     "inst_net": 267.1,
+     "foreign_pct": 28.421875,
+     "supply": "🟢 쌍끌이 매집(외국인+기관)"
     },
     {
      "tk": "272450.KS",
@@ -6882,18 +6882,18 @@
        }
       ]
      },
-     "rs3": 62.8,
-     "rs6": 79.7,
+     "rs3": 51.7,
+     "rs6": 71.6,
      "gap": 5.1,
      "gaplvl": "M",
-     "from_high": -15.4,
+     "from_high": -22.2,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": 92.7,
+     "inst_net": 37.6,
+     "foreign_pct": 5.328125,
+     "supply": "🟢 쌍끌이 매집(외국인+기관)"
     },
     {
      "tk": "089590.KS",
@@ -6915,18 +6915,18 @@
        }
       ]
      },
-     "rs3": 149.0,
-     "rs6": 155.5,
+     "rs3": 139.9,
+     "rs6": 149.8,
      "gap": 9.1,
      "gaplvl": "H",
-     "from_high": -3.6,
+     "from_high": -10.2,
      "pe": null,
      "fpe": null,
      "peg": null,
-     "foreign_net": null,
-     "inst_net": null,
-     "foreign_pct": null,
-     "supply": "— 수급 미확인"
+     "foreign_net": 186.3,
+     "inst_net": 303.4,
+     "foreign_pct": 9.8203125,
+     "supply": "🟢 쌍끌이 매집(외국인+기관)"
     }
    ],
    "med": -106.2,
